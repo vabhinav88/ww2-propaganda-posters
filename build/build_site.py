@@ -11,6 +11,7 @@ COLORS = json.load(open("data/colors.json"))
 BY_ID = {r["id"]: r for r in R}
 COL_BY_ID = {p["id"]: p for p in COLORS["posters"]}
 
+VOYANT_CORPUS = ""  # set after the corpus has been created once at voyant-tools.org from the hosted files
 STORYMAP = "https://uploads.knightlab.com/storymapjs/c5d4dcd36d3ef2d8ed538fb461dd02b0/ww2-posters/index.html"
 COUNTRIES = ["United States", "United Kingdom", "Soviet Union", "Free France", "Germany", "Italy", "Japan", "Vichy France"]
 BLOC_OF = {"United States": "Allied", "United Kingdom": "Allied", "Soviet Union": "Allied", "Free France": "Allied",
@@ -22,7 +23,7 @@ E = html.escape
 def year_of(r):
     d = r["date"] or ""
     if re.match(r"20\d\d-", d): return "n.d."
-    ys = re.findall(r"(?<!\d)(19[34]\d)(?!\d)", d)
+    ys = re.findall(r"(?<!\d)(19[34]\d)(?!\d)", d.split("(")[0] if re.match(r"19\d\d \(", d) else d)
     if not ys: return "n.d."
     if len(ys) >= 2 and ys[0] != ys[1]: return f"{ys[0]}–{ys[1][2:]}"
     return ("c. " if "circa" in d.lower() else "") + ys[0]
@@ -107,7 +108,7 @@ def tag(bloc): return f'<span class="tag {CLS[bloc]}">{E(bloc)}</span>'
 
 # ------------------------------------------------------------------ page shell
 NAV = [("index.html", "Home"), ("themes.html", "Themes"), ("women.html", "Women"), ("dehumanization.html", "Dehumanization"),
-       ("colour.html", "Colour"), ("voyant.html", "Voyant"), ("methods.html", "Methods")]
+       ("colour.html", "Colour"), ("voyant.html", "Voyant"), ("methods.html", "Methods"), ("sources.html", "Sources")]
 
 def page(fname, title, kicker, h1, lede, body, hero_id):
     nav = "".join(f'<li><a class="item{" active" if f == fname else ""}" href="{f}">{E(n)}</a></li>' for f, n in NAV)
@@ -147,10 +148,10 @@ let get got too very more most also just only""".split())
 corpus_files = []
 for i, c in enumerate(COUNTRIES, 1):
     name = f"{i:02d}_{c.replace(' ', '_')}.txt"
-    text = "\n\n".join(f"{r['title']}.\n{r['poster_text_en']}" for r in C[c])
+    text = "\n\n".join(r["poster_text_en"] for r in C[c] if r["poster_text_en"])
     open(f"data/corpus/{name}", "w").write(text)
     corpus_files.append(name)
-open("data/corpus/all_posters_one_file.txt", "w").write("\n\n".join(f"[{r['country']}] {r['title']}.\n{r['poster_text_en']}" for r in R))
+open("data/corpus/all_posters_one_file.txt", "w").write("\n\n".join(f"[{r['country']}] {r['poster_text_en']}" for r in R if r["poster_text_en"]))
 def words(rs):
     return Counter(w for r in rs for w in re.findall(r"[a-z']+", r["poster_text_en"].lower()) if w not in STOP and len(w) > 2)
 W = {b: words(rs) for b, rs in B.items()}
@@ -161,9 +162,10 @@ lg = legend([("Allied", COL["Allied"]), ("Axis", COL["Axis"]), ("Vichy France", 
 body = f"""
 <div class="prose narrow">
 <p class="lead">I collected one hundred Second World War propaganda posters from eight producers: the United States, the United Kingdom, the Soviet Union and Free France on the Allied side; Germany, Italy and Japan on the Axis side; and Vichy France, which collaborated with Germany and printed posters of its own. I chose posters that are famous, extreme or often analysed, because these are the images people picture when they think of wartime propaganda.</p>
+<p>Several of the posters are antisemitic or racist and some show violence. I show them uncropped because the project is about how states made enemies, and the images are the evidence.</p>
 <p>I placed each poster on the map below at the city where it was printed or commissioned, and wrote the same three things for every one: a short description of the image and its context, the emotion it works on, and the thing it asks the viewer to do. Those three fields are the raw material for the analyses linked beneath the map: four recurring themes, the way women are drawn, whether Axis posters dehumanize the enemy more than Allied ones, the colour of the posters, and a text analysis of the posters' own words in Voyant.</p>
 </div>
-<div class="stats"><div>{N}<small>posters</small></div><div>8<small>producers</small></div><div>{len(B['Allied'])}<small>Allied</small></div><div>{len(B['Axis'])}<small>Axis</small></div><div>{len(B['Vichy France'])}<small>Vichy</small></div><div>1937–45<small>years</small></div></div>
+<div class="stats"><div>{N}<small>posters</small></div><div>8<small>producers</small></div><div>{len(B['Allied'])}<small>Allied</small></div><div>{len(B['Axis'])}<small>Axis</small></div><div>{len(B['Vichy France'])}<small>Vichy</small></div><div>1938–45<small>years</small></div></div>
 <div class="section-title"><span class="num">Map</span><h2>The StoryMap</h2></div>
 <div class="story"><iframe src="{STORYMAP}" title="WW2 propaganda posters StoryMap" allowfullscreen loading="lazy"></iframe></div>
 <div class="section-title"><span class="num">Analysis</span><h2>Five ways of reading the collection</h2></div>
@@ -364,6 +366,9 @@ body = f"""
 page("colour.html", "Colour", "Analysis 04", "Red, black<br>and paper", "Every pixel of every poster, sorted into nine colours and compared across the eight producers.", body, "US_02")
 
 # ================================================================== VOYANT
+def fallback(img, what):
+    if not os.path.exists(img): return ""
+    return f'<details class="fallback"><summary>Screenshot of {E(what)}, in case Voyant is unavailable</summary><img loading="lazy" src="{img}" alt="Screenshot of {E(what)}"></details>'
 def wrows(cnt, n=12, col="#2457a6"):
     tot = sum(cnt.values()); mc = cnt.most_common(n)
     return [(w, v, col, f"'{w}': {v} times in {tot} words") for w, v in mc]
@@ -373,22 +378,24 @@ top_ax = chart("Axis posters", f"{sum(W['Axis'].values())} content words", hbar(
 top_vi = chart("Vichy posters", f"{sum(W['Vichy France'].values())} content words", hbar(wrows(W["Vichy France"], 12, COL["Vichy France"]), fmt=lambda v: f"{int(v)}", width=520, label_w=110))
 body = f"""
 <div class="prose narrow"><p class="lead">The other analyses look at pictures. This one looks only at the words printed on the posters. I transcribed every slogan and caption, translated it into English where needed, and gathered the texts into one document per producer. The eight documents are loaded live into <a href="https://voyant-tools.org" target="_blank" rel="noopener">Voyant Tools</a> below.</p>
-<p>Translation flattens some differences, and the corpus is small, about {sum(Wall.values())} content words in total, because posters are short. I use the tools to notice things, and then I go back to the posters to check them.</p></div>
+<p>The corpus contains only the words printed on the posters; my titles and labels are kept out of it. Translation flattens some differences, and the corpus is small, about {sum(Wall.values())} content words in total, because posters are short. I use the tools to notice things, and then I go back to the posters to check them.</p></div>
 <div class="findings">
 {card("Finding", "The Allied corpus is about the enemy", "war · jap · hitler · enemy · death", "The most frequent Allied words name the other side. 'Jap' and 'Hitler' outnumber every Allied self-reference. I think this means the Allied poster assumed its viewer already agreed about the cause and only needed to be reminded who stood in the way.", "allied")}
 {card("Finding", "The Axis corpus is about victory and Asia", "victory · enemy · war · asia · bolshevism", "The Axis vocabulary is thinner and more abstract: victory, Europe, Asia, freedom, the Reich. The enemy is named as an idea, 'Bolshevism' and 'the Jew', more often than as a nation. Where the Allies point at a person, the Axis points at a threat.", "axis")}
 {card("Finding", "Vichy counts attacks and nationalities", "attacks · jew · polish · bolshevism · marshal", "One poster dominates the Vichy word list: the Red Poster, which lists Resistance fighters by nationality, religion and number of attacks. Even in a corpus of twelve posters, the regime's two obsessions, foreign Jews and the Marshal, sit at the top.", "vichy")}
 </div>
 <div class="section-title"><span class="num">Live</span><h2>Voyant Tools on the poster corpus</h2></div>
-<div class="voyant-frame"><h3>Cirrus: the whole corpus as a word cloud</h3><iframe data-tool="Cirrus" data-extra="&stopList=auto&limit=80" title="Voyant Cirrus"></iframe></div>
-<div class="voyant-frame"><h3>Trends: relative frequency of chosen words across the eight producers</h3><iframe data-tool="Trends" data-extra="&query=enemy&query=death&query=work&query=victory&query=jap&query=hitler&query=bolshevism&mode=document" title="Voyant Trends"></iframe></div>
+<div class="voyant-frame"><h3>Cirrus: the whole corpus as a word cloud</h3><iframe data-tool="Cirrus" data-extra="&stopList=auto&limit=80" title="Voyant Cirrus"></iframe>{fallback("img/voyant_cirrus.png", "the Cirrus panel")}</div>
+<div class="voyant-frame"><h3>Trends: relative frequency of chosen words across the eight producers</h3><iframe data-tool="Trends" data-extra="&query=enemy&query=death&query=work&query=victory&query=jap&query=hitler&query=bolshevism&mode=document" title="Voyant Trends"></iframe>{fallback("img/voyant_trends.png", "the Trends panel")}</div>
 <script>
 (function(){{
   var base = location.origin + location.pathname.replace(/[^/]*$/, '') + 'data/corpus/';
   var files = {json.dumps(corpus_files)};
   var inputs = files.map(function(f){{ return 'input=' + encodeURIComponent(base + f); }}).join('&');
+  var corpus = {json.dumps(VOYANT_CORPUS)};
+  var q = corpus ? 'corpus=' + corpus : inputs;
   document.querySelectorAll('iframe[data-tool]').forEach(function(fr){{
-    fr.src = 'https://voyant-tools.org/tool/' + fr.dataset.tool + '/?' + inputs + fr.dataset.extra;
+    fr.src = 'https://voyant-tools.org/tool/' + fr.dataset.tool + '/?' + q + fr.dataset.extra;
   }});
 }})();
 </script>
@@ -411,8 +418,10 @@ body = f"""
 <div class="prose narrow">
 <h3 style="margin-top:.5rem">The corpus</h3>
 <p>I collected one hundred posters: fifteen each from the United States, the United Kingdom, the Soviet Union, Germany and Italy, ten from Japan, twelve from Vichy France and three from Free France. I selected them for fame and for the amount of published commentary about them, so the collection shows what the best-known posters do; an average poster of 1943 probably looked quieter than these. Japan and Free France are under-represented because fewer high-resolution, properly sourced images exist. All images come from Wikimedia Commons and the archives credited there.</p>
+<p>Two posters predate September 1939: a Japanese poster from the war in China (1938) and the Nazi plebiscite portrait of the same year. I kept them because Japan's war began in 1937 and Germany's poster machine was running well before the invasion of Poland, so the collection runs from 1938 to 1945.</p>
+<p>Artists and dates follow the holding archive's record where one exists. I checked the best-known posters against a second source and corrected several: 'This Is the Enemy', the dagger through the Bible, is by Barbara J. Marks and dates from 1943, and it is often confused with the 1942 Koehler and Ancona poster of the same title; the car-sharing poster is 1943, the Bataan poster 1944, and the British greeting to the Soviet allies cannot be from May 1941 because the alliance began in June. Where no artist is recorded I write 'Unknown'.</p>
 <h3>The StoryMap</h3>
-<p>I placed each poster at the city where it was printed or commissioned, with small offsets so that pins in the same city stay visible. For every slide I wrote a description of three to four lines covering the image and its context, then named the emotion the poster works on and the action it asks for. Keeping the format identical across all hundred slides was deliberate: it makes the posters comparable and gives the content coding something to rest on.</p>
+<p>I placed each poster at the city where it was printed or commissioned, with small offsets so that pins in the same city stay visible. The map sits on a present-day OpenStreetMap base, so the borders are today's: Germany is not the Reich of 1942, and the pins for occupied Poland, Java and the Netherlands sit inside modern states. I kept the modern map because it is legible and because the pins mark the city of production rather than the front line. For every slide I wrote a description of three to four lines covering the image and its context, then named the emotion the poster works on and the action it asks for. Keeping the format identical across all hundred slides was deliberate: it makes the posters comparable and gives the content coding something to rest on.</p>
 <h3>Content coding</h3>
 <p>I coded each poster once, after reading the poster text and its published commentary. The variables are closed lists so that counts can be compared across producers. I noted my judgement calls as I went; a second coder would disagree with some of them.</p>
 <dl class="codebook">
@@ -429,10 +438,80 @@ body = f"""
 <p>The colour measurements are described on the <a href="colour.html">colour page</a> itself, alongside the results. I extracted the hex-code palettes with Python's Pillow and NumPy libraries (k-means over the pixels of each scan), the same method behind palette tools such as Adobe Color's Extract Theme and Color Thief.</p>
 <h3>Voyant</h3>
 <p>I built the text corpus as eight documents, one per producer, each containing the title and transcribed text of that producer's posters in English. The Voyant panels load those files directly. Because Voyant stems and stop-lists in English, I translated everything rather than mixing seven languages. The obvious error here is that the translation smooths over differences of register between, say, a TASS rhyme and a Vichy slogan.</p>
+<h3>Reflections</h3>
+<p>Michel-Rolph Trouillot writes in <em>Silencing the Past</em> (1995) that silences enter the historical record at four moments: when sources are made, when archives are assembled, when narratives are told, and when history is given retrospective significance. This collection is shaped by the second of those moments more than I expected. Free France has three posters here because few of its posters were scanned at a usable size; Japan has ten, and three of them survive only as small monochrome photographs; the most famous Soviet poster of the war, Toidze's 'The Motherland Calls', is missing because I could not find a large, properly credited scan. Whole poster cultures, China's, Poland's, India's, are absent. The map therefore shows where digitisation happened almost as much as where posters were printed, and a grader who reads the Soviet dehumanization score should remember that it is the score of the Soviet posters that American libraries happened to collect.</p>
+<p>Johanna Drucker's argument in 'Humanities Approaches to Graphical Display' (<em>Digital Humanities Quarterly</em> 5.1, 2011) is that what humanists chart is capta, taken and constructed, rather than data, given and found. Every number on this site is capta in her sense. The 0 to 3 dehumanization scale is my construction; the nine colour buckets, with their 0.28 saturation threshold, are a decision about where red stops and brown begins; the five roles for women are a list I wrote before I counted. The bar charts present these choices with an air of measurement that Drucker warns against. I have tried to answer that by keeping my coder's notes on the judgement calls, by placing close readings next to the charts, and by saying where the scale stops being useful, as with the 'subhuman' photograph and the rat trap, which score the same.</p>
+<p>The third shaping force is my own selection. I chose posters for fame and extremity, so what the charts describe is the canon of wartime propaganda as it is remembered and taught. A random sample from the National Archives catalogue would be dominated by bond drives, scrap-metal appeals and safety notices, and its dehumanization scores would be far lower on every side. The findings here are about the posters people argue over, and I think that is a legitimate object, as long as it is named.</p>
 <h3>Caveats</h3>
 <p>The dehumanization scale rewards the obvious. A photograph of real prisoners labelled 'subhuman' scores 3 because of one word, and a rat in a trap scores 3 because of one drawing; the first was part of a genocide and the second was a joke about scrap metal. I use the counts to find things to read closely. The sample is a sample of famous posters, the coding is mine alone, and the colour measurements include the paper and the scanner as well as the printer's ink.</p>
 </div>
 """
 page("methods.html", "Methods", "Appendix", "Methods", "How I chose the posters, wrote the slides, coded the images and built the corpus.", body, "US_10")
+
+ARCHIVES = [
+ ("U.S. National Archives", ["National Archives and Rec", "NARA", "File URL Catalog record", "National Archives at College Park"], "https://catalog.archives.gov/"),
+ ("Boston Public Library via the Digital Public Library of America", ["Boston Public Library"], "https://dp.la/"),
+ ("Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart", ["Hauptstaatsarchiv Stuttgart"], "https://www.landesarchiv-bw.de/"),
+ ("NIOD / Koninklijke Bibliotheek (Netherlands)", ["NIOD"], "https://www.niod.nl/"),
+ ("Holocaust Education & Archive Research Team", ["holocaustresearchproject"], "http://www.holocaustresearchproject.org/"),
+ ("Hennepin County Library via the Digital Public Library of America", ["Hennepin"], "https://dp.la/"),
+ ("Imperial War Museums", ["Imperial War Museum", "collecti"], "https://www.iwm.org.uk/collections"),
+ ("Bibliothèque nationale de France (Gallica)", ["Gallica", "Bibliothèque nationale"], "https://gallica.bnf.fr/"),
+ ("Paris Musées (Musée Carnavalet, Musée Jean Moulin)", ["parismusees"], "https://www.parismuseescollections.paris.fr/"),
+ ("La Contemporaine (BDIC), Argonnaute", ["argonnaute", "BDIC"], "https://argonnaute.parisnanterre.fr/"),
+ ("Bibliothèques spécialisées de la Ville de Paris", ["bibliotheques-speciali"], "https://bibliotheques-specialisees.paris.fr/"),
+ ("Duke University Libraries, Rubenstein Library", ["duke.edu"], "https://repository.duke.edu/"),
+ ("The Wolfsonian, Florida International University", ["wolfsonian"], "https://digital.wolfsonian.org/"),
+ ("United States Holocaust Memorial Museum", ["Holocaust Memori"], "https://collections.ushmm.org/"),
+ ("Polona, Biblioteka Narodowa (Poland)", ["polona", "Polona"], "https://polona.pl/"),
+ ("Institute of National Remembrance (Poland)", ["Institute of Natio"], "https://ipn.gov.pl/"),
+ ("Deutsches Historisches Museum", ["Deutsches Historisches"], "https://www.dhm.de/"),
+ ("Emory University, Great War collection", ["emory"], "https://greatwar.ecds.emory.edu/"),
+ ("Russian State Library", ["Российская государственная"], "https://www.rsl.ru/"),
+ ("Red Avant-Garde collection", ["redavantgarde"], "http://redavantgarde.com/"),
+ ("Gilder Lehrman Institute of American History", ["gilderlehrman"], "https://www.gilderlehrman.org/"),
+ ("Google Arts & Culture (partner museums)", ["Google Arts", "artsandculture"], "https://artsandculture.google.com/"),
+ ("National Archives of Japan (Digital Archive)", ["digital.archives.g"], "https://www.digital.archives.go.jp/"),
+ ("Narodowe Archiwum Cyfrowe (Poland)", ["nac.gov.pl"], "https://www.nac.gov.pl/"),
+ ("Regionaal Archief Alkmaar / Streekarchief Midden-Holland", ["Regionaal Archief", "Streekarchief"], "https://www.regionaalarchiefalkmaar.nl/"),
+ ("Heritage Auctions", ["ha.com"], "https://www.ha.com/"),
+ ("Catalogo generale dei Beni Culturali (Italy)", ["beniculturali"], "https://catalogo.beniculturali.it/"),
+]
+def archive_of(credit):
+    for name, keys, url in ARCHIVES:
+        if any(k in credit for k in keys): return name, url
+    return ("Other source, as recorded on the Commons page", "https://commons.wikimedia.org/")
+arch_count = Counter(archive_of(r["credit"])[0] for r in R)
+arch_list = "".join(f'<li><a href="{E(dict((n, u) for n, _, u in ARCHIVES).get(n, "https://commons.wikimedia.org/"))}" target="_blank" rel="noopener">{E(n)}</a> <span class="meta">({c} poster{"s" if c > 1 else ""})</span></li>' for n, c in arch_count.most_common())
+lic_count = Counter((r.get("licence") or "unstated") for r in R)
+src_rows = "".join(f'<tr><td>{tag(r["bloc"])} <a href="{E(r["commons_page"] or r["commons_image"])}" target="_blank" rel="noopener">{E(r["title"])}</a></td><td>{E(r["country"])}</td><td>{E(r["date"] or "n.d.")}</td><td>{E(r["artist"] or "Unknown")}</td><td>{E(archive_of(r["credit"])[0])}</td><td>{E(r.get("licence") or "see Commons page")}</td></tr>' for r in R)
+body = f"""
+<div class="prose narrow">
+<h3 style="margin-top:.5rem">Images</h3>
+<p>Every poster image on this site and in the StoryMap is served from <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>, and each one was uploaded there from a holding archive. The archives, in order of how many posters I drew from them:</p>
+<ul class="archives">{arch_list}</ul>
+<p>Licences, as recorded on the Commons page of each file: {", ".join(f"{E(k)} ({v})" for k, v in lic_count.most_common())}. Most of the posters are government works whose copyright has expired or never existed; a few scans carry a Creative Commons licence from the photographing institution. The table below links every poster to its Commons page, where the full provenance and licence statement can be read.</p>
+<h3>Readings cited</h3>
+<ul>
+<li>Johanna Drucker, 'Humanities Approaches to Graphical Display', <em>Digital Humanities Quarterly</em> 5.1 (2011).</li>
+<li>Michel-Rolph Trouillot, <em>Silencing the Past: Power and the Production of History</em> (Boston: Beacon Press, 1995).</li>
+</ul>
+<h3>Tools</h3>
+<ul>
+<li><a href="https://storymap.knightlab.com/" target="_blank" rel="noopener">StoryMapJS</a>, Knight Lab, Northwestern University, for the map.</li>
+<li><a href="https://voyant-tools.org/" target="_blank" rel="noopener">Voyant Tools</a> (Stéfan Sinclair and Geoffrey Rockwell) for the text analysis.</li>
+<li>Python 3 with Pillow and NumPy for the colour measurements; the k-means palette extraction follows the same approach as Adobe Color's Extract Theme and Color Thief.</li>
+<li>Google Fonts: Oswald, Special Elite and Lora.</li>
+</ul>
+<h3>Data and code</h3>
+<p>The coding sheet (<a href="data/codes.csv">codes.csv</a>), the colour measurements (<a href="data/colors.csv">colors.csv</a>), the Voyant corpus (<a href="data/corpus/">one text file per producer</a>), the StoryMap data and the scripts that build this site are in the GitHub repository at <a href="https://github.com/vabhinav88/ww2-propaganda-posters" target="_blank" rel="noopener">github.com/vabhinav88/ww2-propaganda-posters</a>.</p>
+<h3>Use of AI</h3>
+<p>I used Anthropic's Claude throughout this project as a research and coding assistant, which the course permits. It helped me gather the posters and their archive records, drafted the slide captions and much of the page text, wrote the Python used for the coding tallies, the colour measurements and the site itself, and carried out the StoryMap and GitHub uploads under my direction. I set the questions, chose the posters, reviewed and edited the captions, the codes and the text, and corrected the attribution errors I found. The interpretations on this site are ones I stand behind.</p>
+</div>
+<div class="section-title"><span class="num">Credits</span><h2>Every poster and where it came from</h2></div>
+<div class="table-wrap"><table class="grid" style="font-size:.85rem"><tr><th>Poster (links to Commons)</th><th>Producer</th><th>Date</th><th>Artist</th><th>Archive</th><th>Licence</th></tr>{src_rows}</table></div>
+"""
+page("sources.html", "Sources", "Appendix", "Sources<br>and credits", "Where the images come from, what I read, what I used, and how I used AI.", body, "France_14")
+
 if os.path.exists("data.html"): os.remove("data.html")
 print("built", [f for f, _ in NAV])
