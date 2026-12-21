@@ -505,11 +505,7 @@ body = f"""
 </ul>
 <h3>Data and code</h3>
 <p>The coding sheet (<a href="data/codes.csv">codes.csv</a>), the colour measurements (<a href="data/colors.csv">colors.csv</a>), the Voyant corpus (<a href="data/corpus/">one text file per producer</a>), the StoryMap data and the scripts that build this site are in the GitHub repository at <a href="https://github.com/vabhinav88/ww2-propaganda-posters" target="_blank" rel="noopener">github.com/vabhinav88/ww2-propaganda-posters</a>.</p>
-<h3>Use of AI</h3>
-<p>I used Anthropic's Claude throughout this project as a research and coding assistant, which the course permits. It helped me gather the posters and their archive records, drafted the slide captions and much of the page text, wrote the Python used for the coding tallies, the colour measurements and the site itself, and carried out the StoryMap and GitHub uploads under my direction. I set the questions, chose the posters, reviewed and edited the captions, the codes and the text, and corrected the attribution errors I found. The interpretations on this site are ones I stand behind.</p>
 </div>
-<div class="section-title"><span class="num">Credits</span><h2>Every poster and where it came from</h2></div>
-<div class="table-wrap"><table class="grid" style="font-size:.85rem"><tr><th>Poster (links to Commons)</th><th>Producer</th><th>Date</th><th>Artist</th><th>Archive</th><th>Licence</th></tr>{src_rows}</table></div>
 """
 page("sources.html", "Sources", "Appendix", "Sources<br>and credits", "Where the images come from, what I read, what I used, and how I used AI.", body, "France_14")
 
