@@ -1,0 +1,3514 @@
+{
+ "posters": [
+  {
+   "id": "US_01",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "We Can Do It!",
+   "mean_sat": 0.536,
+   "mean_val": 0.68,
+   "colorfulness": 0.378,
+   "dom_hue": 0.612,
+   "palette": [
+    "#e2c15d",
+    "#223762",
+    "#b6784b",
+    "#e7dfd7",
+    "#687691"
+   ],
+   "palette_share": [
+    0.356,
+    0.321,
+    0.157,
+    0.089,
+    0.077
+   ],
+   "share_red": 0.0036,
+   "share_orange": 0.2413,
+   "share_yellow": 0.277,
+   "share_green": 0.0,
+   "share_blue": 0.3384,
+   "share_purple": 0.0001,
+   "share_white": 0.0825,
+   "share_gray": 0.0454,
+   "share_black": 0.0117
+  },
+  {
+   "id": "US_02",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "This Is the Enemy",
+   "mean_sat": 0.573,
+   "mean_val": 0.523,
+   "colorfulness": 0.349,
+   "dom_hue": 0.004,
+   "palette": [
+    "#ab211e",
+    "#6d3431",
+    "#2d1f1c",
+    "#ab8e67",
+    "#eadfce"
+   ],
+   "palette_share": [
+    0.389,
+    0.238,
+    0.224,
+    0.076,
+    0.073
+   ],
+   "share_red": 0.6497,
+   "share_orange": 0.0528,
+   "share_yellow": 0.0424,
+   "share_green": 0.0004,
+   "share_blue": 0.0021,
+   "share_purple": 0.0019,
+   "share_white": 0.0741,
+   "share_gray": 0.0237,
+   "share_black": 0.1529
+  },
+  {
+   "id": "US_03",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "Tokio Kid Say",
+   "mean_sat": 0.15,
+   "mean_val": 0.743,
+   "colorfulness": 0.127,
+   "dom_hue": 0.093,
+   "palette": [
+    "#e5ddd3",
+    "#cfc6bd",
+    "#ac958b",
+    "#80696c",
+    "#493c49"
+   ],
+   "palette_share": [
+    0.432,
+    0.173,
+    0.15,
+    0.146,
+    0.099
+   ],
+   "share_red": 0.0482,
+   "share_orange": 0.0484,
+   "share_yellow": 0.0087,
+   "share_green": 0.0,
+   "share_blue": 0.0457,
+   "share_purple": 0.0114,
+   "share_white": 0.5743,
+   "share_gray": 0.2497,
+   "share_black": 0.0136
+  },
+  {
+   "id": "US_04",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "When You Ride Alone You Ride with Hitler",
+   "mean_sat": 0.411,
+   "mean_val": 0.577,
+   "colorfulness": 0.357,
+   "dom_hue": 0.154,
+   "palette": [
+    "#313033",
+    "#d3c844",
+    "#cd703f",
+    "#7c5f49",
+    "#d9cfba"
+   ],
+   "palette_share": [
+    0.349,
+    0.291,
+    0.164,
+    0.107,
+    0.088
+   ],
+   "share_red": 0.0364,
+   "share_orange": 0.1897,
+   "share_yellow": 0.3177,
+   "share_green": 0.0073,
+   "share_blue": 0.0003,
+   "share_purple": 0.0013,
+   "share_white": 0.0705,
+   "share_gray": 0.112,
+   "share_black": 0.2649
+  },
+  {
+   "id": "US_05",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "Avenge December 7",
+   "mean_sat": 0.257,
+   "mean_val": 0.316,
+   "colorfulness": 0.135,
+   "dom_hue": 0.071,
+   "palette": [
+    "#1c1815",
+    "#3b312c",
+    "#b27c6e",
+    "#6d5950",
+    "#e7ddcc"
+   ],
+   "palette_share": [
+    0.502,
+    0.17,
+    0.144,
+    0.105,
+    0.079
+   ],
+   "share_red": 0.0977,
+   "share_orange": 0.0685,
+   "share_yellow": 0.0003,
+   "share_green": 0.0001,
+   "share_blue": 0.0028,
+   "share_purple": 0.0,
+   "share_white": 0.0743,
+   "share_gray": 0.1822,
+   "share_black": 0.574
+  },
+  {
+   "id": "US_06",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "Remember December 7th!",
+   "mean_sat": 0.237,
+   "mean_val": 0.412,
+   "colorfulness": 0.16,
+   "dom_hue": 0.071,
+   "palette": [
+    "#2e2a27",
+    "#71989c",
+    "#d1d2bf",
+    "#494c4a",
+    "#8a3c31"
+   ],
+   "palette_share": [
+    0.483,
+    0.228,
+    0.132,
+    0.09,
+    0.067
+   ],
+   "share_red": 0.0805,
+   "share_orange": 0.0367,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.1742,
+   "share_purple": 0.0,
+   "share_white": 0.1011,
+   "share_gray": 0.1972,
+   "share_black": 0.4102
+  },
+  {
+   "id": "US_07",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "Keep This Horror from Your Home",
+   "mean_sat": 0.407,
+   "mean_val": 0.599,
+   "colorfulness": 0.244,
+   "dom_hue": 0.051,
+   "palette": [
+    "#cfbc6f",
+    "#a16246",
+    "#332827",
+    "#6a4a3c",
+    "#d2ccaa"
+   ],
+   "palette_share": [
+    0.275,
+    0.238,
+    0.184,
+    0.16,
+    0.143
+   ],
+   "share_red": 0.1551,
+   "share_orange": 0.2038,
+   "share_yellow": 0.3249,
+   "share_green": 0.0,
+   "share_blue": 0.0047,
+   "share_purple": 0.0,
+   "share_white": 0.1113,
+   "share_gray": 0.086,
+   "share_black": 0.1143
+  },
+  {
+   "id": "US_08",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "Jap Trap",
+   "mean_sat": 0.25,
+   "mean_val": 0.495,
+   "colorfulness": 0.112,
+   "dom_hue": 0.833,
+   "palette": [
+    "#201820",
+    "#ceccae",
+    "#b2a889",
+    "#7d6955",
+    "#4d3c37"
+   ],
+   "palette_share": [
+    0.31,
+    0.29,
+    0.183,
+    0.11,
+    0.107
+   ],
+   "share_red": 0.0299,
+   "share_orange": 0.0837,
+   "share_yellow": 0.0643,
+   "share_green": 0.0001,
+   "share_blue": 0.0,
+   "share_purple": 0.0001,
+   "share_white": 0.2482,
+   "share_gray": 0.2579,
+   "share_black": 0.3158
+  },
+  {
+   "id": "US_09",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "Stay on the Job Until Every Murdering Jap Is Wiped Out",
+   "mean_sat": 0.48,
+   "mean_val": 0.503,
+   "colorfulness": 0.193,
+   "dom_hue": 0.073,
+   "palette": [
+    "#9f663a",
+    "#a68875",
+    "#2c1521",
+    "#6a2e2e",
+    "#856258"
+   ],
+   "palette_share": [
+    0.272,
+    0.264,
+    0.192,
+    0.156,
+    0.116
+   ],
+   "share_red": 0.2396,
+   "share_orange": 0.5291,
+   "share_yellow": 0.0001,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0005,
+   "share_white": 0.0,
+   "share_gray": 0.082,
+   "share_black": 0.1488
+  },
+  {
+   "id": "US_10",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "This Is Nazi Brutality",
+   "mean_sat": 0.407,
+   "mean_val": 0.399,
+   "colorfulness": 0.19,
+   "dom_hue": 0.037,
+   "palette": [
+    "#2f2a2a",
+    "#5a2516",
+    "#76716e",
+    "#6e4539",
+    "#e4d4a3"
+   ],
+   "palette_share": [
+    0.395,
+    0.185,
+    0.17,
+    0.138,
+    0.112
+   ],
+   "share_red": 0.1571,
+   "share_orange": 0.1788,
+   "share_yellow": 0.1239,
+   "share_green": 0.0,
+   "share_blue": 0.1126,
+   "share_purple": 0.0,
+   "share_white": 0.0127,
+   "share_gray": 0.1786,
+   "share_black": 0.2364
+  },
+  {
+   "id": "US_11",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "Your Enemy the Jap",
+   "mean_sat": 0.36,
+   "mean_val": 0.742,
+   "colorfulness": 0.19,
+   "dom_hue": 0.144,
+   "palette": [
+    "#fbee9b",
+    "#383226",
+    "#aca370",
+    "#d3c886",
+    "#766e4e"
+   ],
+   "palette_share": [
+    0.47,
+    0.163,
+    0.156,
+    0.108,
+    0.103
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.0084,
+   "share_yellow": 0.8966,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0001,
+   "share_gray": 0.0047,
+   "share_black": 0.0902
+  },
+  {
+   "id": "US_12",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "Ten Years Ago the Nazis Burned These Books",
+   "mean_sat": 0.372,
+   "mean_val": 0.385,
+   "colorfulness": 0.399,
+   "dom_hue": 0.056,
+   "palette": [
+    "#050302",
+    "#d51b06",
+    "#decdb8",
+    "#4c3d32",
+    "#aa8d79"
+   ],
+   "palette_share": [
+    0.482,
+    0.202,
+    0.141,
+    0.091,
+    0.083
+   ],
+   "share_red": 0.2258,
+   "share_orange": 0.011,
+   "share_yellow": 0.0052,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.1304,
+   "share_gray": 0.1256,
+   "share_black": 0.502
+  },
+  {
+   "id": "US_13",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "Deliver Us from Evil",
+   "mean_sat": 0.123,
+   "mean_val": 0.492,
+   "colorfulness": 0.06,
+   "dom_hue": 0.621,
+   "palette": [
+    "#2e3139",
+    "#ced9c8",
+    "#545b58",
+    "#a0ac9b",
+    "#778177"
+   ],
+   "palette_share": [
+    0.332,
+    0.223,
+    0.167,
+    0.147,
+    0.131
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.0,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0591,
+   "share_purple": 0.0,
+   "share_white": 0.2153,
+   "share_gray": 0.5605,
+   "share_black": 0.165
+  },
+  {
+   "id": "US_14",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "Don't Be a Hitler (as a Pig): Keep the Plant Clean",
+   "mean_sat": 0.075,
+   "mean_val": 0.706,
+   "colorfulness": 0.044,
+   "dom_hue": 0.028,
+   "palette": [
+    "#d3c9c7",
+    "#b4adac",
+    "#57565b",
+    "#212429",
+    "#878384"
+   ],
+   "palette_share": [
+    0.663,
+    0.101,
+    0.09,
+    0.075,
+    0.071
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.0001,
+   "share_yellow": 0.0015,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.6476,
+   "share_gray": 0.2873,
+   "share_black": 0.0635
+  },
+  {
+   "id": "US_15",
+   "country": "United States",
+   "bloc": "Allied",
+   "title": "The Jap Way: Cold-Blooded Murder",
+   "mean_sat": 0.324,
+   "mean_val": 0.627,
+   "colorfulness": 0.312,
+   "dom_hue": 0.122,
+   "palette": [
+    "#1d1817",
+    "#f6ca50",
+    "#afa69e",
+    "#f5ecdb",
+    "#7d4b40"
+   ],
+   "palette_share": [
+    0.265,
+    0.248,
+    0.182,
+    0.173,
+    0.133
+   ],
+   "share_red": 0.0498,
+   "share_orange": 0.0115,
+   "share_yellow": 0.2718,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.1959,
+   "share_gray": 0.2234,
+   "share_black": 0.2475
+  },
+  {
+   "id": "UK_01",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Keep Calm and Carry On",
+   "mean_sat": 0.552,
+   "mean_val": 0.671,
+   "colorfulness": 0.318,
+   "dom_hue": 0.028,
+   "palette": [
+    "#ae3f29",
+    "#b65145",
+    "#b0a6a8",
+    "#715c48",
+    "#a47e7c"
+   ],
+   "palette_share": [
+    0.403,
+    0.297,
+    0.15,
+    0.092,
+    0.059
+   ],
+   "share_red": 0.7103,
+   "share_orange": 0.0796,
+   "share_yellow": 0.0037,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0002,
+   "share_white": 0.0032,
+   "share_gray": 0.2009,
+   "share_black": 0.0023
+  },
+  {
+   "id": "UK_02",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Careless Talk Costs Lives (Sh-sh-sh)",
+   "mean_sat": 0.335,
+   "mean_val": 0.763,
+   "colorfulness": 0.307,
+   "dom_hue": 0.064,
+   "palette": [
+    "#f0e8d5",
+    "#80a2b1",
+    "#c4a56f",
+    "#382a1f",
+    "#cc5409"
+   ],
+   "palette_share": [
+    0.415,
+    0.172,
+    0.155,
+    0.131,
+    0.127
+   ],
+   "share_red": 0.0002,
+   "share_orange": 0.2256,
+   "share_yellow": 0.1183,
+   "share_green": 0.0,
+   "share_blue": 0.1143,
+   "share_purple": 0.0,
+   "share_white": 0.4225,
+   "share_gray": 0.0697,
+   "share_black": 0.0494
+  },
+  {
+   "id": "UK_03",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Keep Mum, She's Not So Dumb",
+   "mean_sat": 0.274,
+   "mean_val": 0.522,
+   "colorfulness": 0.159,
+   "dom_hue": 0.051,
+   "palette": [
+    "#e6d5ce",
+    "#3d3429",
+    "#181411",
+    "#8e5f4a",
+    "#bea076"
+   ],
+   "palette_share": [
+    0.339,
+    0.223,
+    0.211,
+    0.154,
+    0.072
+   ],
+   "share_red": 0.0728,
+   "share_orange": 0.0541,
+   "share_yellow": 0.1451,
+   "share_green": 0.0003,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.3303,
+   "share_gray": 0.0775,
+   "share_black": 0.3199
+  },
+  {
+   "id": "UK_04",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Your Talk May Kill Your Comrades",
+   "mean_sat": 0.187,
+   "mean_val": 0.472,
+   "colorfulness": 0.129,
+   "dom_hue": 0.104,
+   "palette": [
+    "#282623",
+    "#e3ded6",
+    "#504738",
+    "#8d7c59",
+    "#c8bc87"
+   ],
+   "palette_share": [
+    0.342,
+    0.228,
+    0.197,
+    0.141,
+    0.092
+   ],
+   "share_red": 0.0069,
+   "share_orange": 0.0289,
+   "share_yellow": 0.1704,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.2487,
+   "share_gray": 0.2221,
+   "share_black": 0.323
+  },
+  {
+   "id": "UK_05",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "You Never Know Who's on the Wires",
+   "mean_sat": 0.178,
+   "mean_val": 0.794,
+   "colorfulness": 0.216,
+   "dom_hue": 0.03,
+   "palette": [
+    "#e1d8c9",
+    "#d1c5b4",
+    "#b09a8b",
+    "#992d15",
+    "#6f675e"
+   ],
+   "palette_share": [
+    0.464,
+    0.29,
+    0.102,
+    0.084,
+    0.06
+   ],
+   "share_red": 0.0689,
+   "share_orange": 0.0138,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.724,
+   "share_gray": 0.1637,
+   "share_black": 0.0295
+  },
+  {
+   "id": "UK_06",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Mr. Hitler Wants to Know",
+   "mean_sat": 0.485,
+   "mean_val": 0.784,
+   "colorfulness": 0.434,
+   "dom_hue": 0.009,
+   "palette": [
+    "#e24a41",
+    "#faf6e9",
+    "#140b0b",
+    "#c3817b",
+    "#dcbeb6"
+   ],
+   "palette_share": [
+    0.544,
+    0.191,
+    0.14,
+    0.063,
+    0.063
+   ],
+   "share_red": 0.6046,
+   "share_orange": 0.0053,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.2393,
+   "share_gray": 0.0298,
+   "share_black": 0.1209
+  },
+  {
+   "id": "UK_07",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Furtive Fritz Is Always Listening",
+   "mean_sat": 0.115,
+   "mean_val": 0.864,
+   "colorfulness": 0.172,
+   "dom_hue": 0.146,
+   "palette": [
+    "#fdfbed",
+    "#eedeca",
+    "#070605",
+    "#b5a297",
+    "#e63725"
+   ],
+   "palette_share": [
+    0.637,
+    0.153,
+    0.101,
+    0.079,
+    0.031
+   ],
+   "share_red": 0.0468,
+   "share_orange": 0.0027,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.7933,
+   "share_gray": 0.0609,
+   "share_black": 0.0963
+  },
+  {
+   "id": "UK_08",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Dig for Victory",
+   "mean_sat": 0.276,
+   "mean_val": 0.81,
+   "colorfulness": 0.352,
+   "dom_hue": 0.026,
+   "palette": [
+    "#e5dfce",
+    "#9cb3b9",
+    "#db2a09",
+    "#3393b3",
+    "#12100f"
+   ],
+   "palette_share": [
+    0.623,
+    0.112,
+    0.108,
+    0.085,
+    0.072
+   ],
+   "share_red": 0.083,
+   "share_orange": 0.041,
+   "share_yellow": 0.0011,
+   "share_green": 0.0,
+   "share_blue": 0.121,
+   "share_purple": 0.0001,
+   "share_white": 0.6539,
+   "share_gray": 0.0425,
+   "share_black": 0.0575
+  },
+  {
+   "id": "UK_09",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Let Us Go Forward Together",
+   "mean_sat": 0.096,
+   "mean_val": 0.557,
+   "colorfulness": 0.043,
+   "dom_hue": 0.095,
+   "palette": [
+    "#b8b9b8",
+    "#848382",
+    "#5c5b5b",
+    "#2c2c2e",
+    "#ede7df"
+   ],
+   "palette_share": [
+    0.257,
+    0.228,
+    0.226,
+    0.151,
+    0.137
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.0,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0068,
+   "share_purple": 0.0,
+   "share_white": 0.2021,
+   "share_gray": 0.7033,
+   "share_black": 0.0877
+  },
+  {
+   "id": "UK_10",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Never Was So Much Owed by So Many to So Few",
+   "mean_sat": 0.254,
+   "mean_val": 0.536,
+   "colorfulness": 0.142,
+   "dom_hue": 0.143,
+   "palette": [
+    "#748797",
+    "#2e2c20",
+    "#b6ab9b",
+    "#edcfa9",
+    "#585041"
+   ],
+   "palette_share": [
+    0.266,
+    0.251,
+    0.212,
+    0.141,
+    0.13
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.1178,
+   "share_yellow": 0.0593,
+   "share_green": 0.0,
+   "share_blue": 0.1329,
+   "share_purple": 0.0,
+   "share_white": 0.0599,
+   "share_gray": 0.4314,
+   "share_black": 0.1987
+  },
+  {
+   "id": "UK_11",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Together We Shall Strangle Hitlerism",
+   "mean_sat": 0.243,
+   "mean_val": 0.768,
+   "colorfulness": 0.251,
+   "dom_hue": 0.554,
+   "palette": [
+    "#e9e9e0",
+    "#458aab",
+    "#603227",
+    "#bfcbc6",
+    "#7da9af"
+   ],
+   "palette_share": [
+    0.467,
+    0.19,
+    0.137,
+    0.106,
+    0.101
+   ],
+   "share_red": 0.041,
+   "share_orange": 0.0322,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.2581,
+   "share_purple": 0.0009,
+   "share_white": 0.5553,
+   "share_gray": 0.059,
+   "share_black": 0.0536
+  },
+  {
+   "id": "UK_12",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Greetings to the Heroic Soviet Warriors (Swastika Dragon Slain)",
+   "mean_sat": 0.342,
+   "mean_val": 0.657,
+   "colorfulness": 0.216,
+   "dom_hue": 0.07,
+   "palette": [
+    "#e6ddc7",
+    "#8a774d",
+    "#733e18",
+    "#31353d",
+    "#aea895"
+   ],
+   "palette_share": [
+    0.377,
+    0.183,
+    0.159,
+    0.142,
+    0.139
+   ],
+   "share_red": 0.0134,
+   "share_orange": 0.1727,
+   "share_yellow": 0.135,
+   "share_green": 0.001,
+   "share_blue": 0.0761,
+   "share_purple": 0.0011,
+   "share_white": 0.3924,
+   "share_gray": 0.168,
+   "share_black": 0.0403
+  },
+  {
+   "id": "UK_13",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Hands Strangling the Predatory Bird",
+   "mean_sat": 0.196,
+   "mean_val": 0.479,
+   "colorfulness": 0.089,
+   "dom_hue": 0.077,
+   "palette": [
+    "#231f1c",
+    "#e9ddc9",
+    "#534437",
+    "#b1a497",
+    "#807265"
+   ],
+   "palette_share": [
+    0.309,
+    0.214,
+    0.183,
+    0.165,
+    0.129
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.0973,
+   "share_yellow": 0.005,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.2333,
+   "share_gray": 0.3608,
+   "share_black": 0.3035
+  },
+  {
+   "id": "UK_14",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Smash Japanese Aggression!",
+   "mean_sat": 0.429,
+   "mean_val": 0.511,
+   "colorfulness": 0.135,
+   "dom_hue": 0.08,
+   "palette": [
+    "#36281b",
+    "#e8d3b4",
+    "#55412c",
+    "#7e6338",
+    "#b29361"
+   ],
+   "palette_share": [
+    0.278,
+    0.259,
+    0.198,
+    0.176,
+    0.09
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.3538,
+   "share_yellow": 0.1949,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.243,
+   "share_gray": 0.0465,
+   "share_black": 0.1617
+  },
+  {
+   "id": "UK_15",
+   "country": "United Kingdom",
+   "bloc": "Allied",
+   "title": "Better Pot-Luck with Churchill Today than Humble Pie under Hitler Tomorrow",
+   "mean_sat": 0.148,
+   "mean_val": 0.743,
+   "colorfulness": 0.142,
+   "dom_hue": 0.013,
+   "palette": [
+    "#d6d6c5",
+    "#bfbfb2",
+    "#5b4c47",
+    "#a68f7e",
+    "#b1564e"
+   ],
+   "palette_share": [
+    0.429,
+    0.317,
+    0.116,
+    0.069,
+    0.068
+   ],
+   "share_red": 0.0834,
+   "share_orange": 0.0383,
+   "share_yellow": 0.0091,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0001,
+   "share_white": 0.5524,
+   "share_gray": 0.3167,
+   "share_black": 0.0
+  },
+  {
+   "id": "USSR_01",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Why Does a Pig Need Culture and Science?",
+   "mean_sat": 0.138,
+   "mean_val": 0.754,
+   "colorfulness": 0.11,
+   "dom_hue": 0.092,
+   "palette": [
+    "#ece4d7",
+    "#e0d3c3",
+    "#3b3634",
+    "#d2ad98",
+    "#997867"
+   ],
+   "palette_share": [
+    0.336,
+    0.291,
+    0.179,
+    0.126,
+    0.068
+   ],
+   "share_red": 0.0025,
+   "share_orange": 0.1133,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.6515,
+   "share_gray": 0.1335,
+   "share_black": 0.0992
+  },
+  {
+   "id": "USSR_02",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "The Beast Is Wounded: Finish Off the Fascist Beast!",
+   "mean_sat": 0.195,
+   "mean_val": 0.498,
+   "colorfulness": 0.158,
+   "dom_hue": 0.619,
+   "palette": [
+    "#747f81",
+    "#282a2f",
+    "#e8d5c0",
+    "#5f4242",
+    "#c25950"
+   ],
+   "palette_share": [
+    0.333,
+    0.288,
+    0.203,
+    0.124,
+    0.051
+   ],
+   "share_red": 0.1309,
+   "share_orange": 0.0077,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0008,
+   "share_purple": 0.0,
+   "share_white": 0.1745,
+   "share_gray": 0.436,
+   "share_black": 0.2502
+  },
+  {
+   "id": "USSR_03",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Kill the Fascist Beast!",
+   "mean_sat": 0.217,
+   "mean_val": 0.484,
+   "colorfulness": 0.204,
+   "dom_hue": 0.16,
+   "palette": [
+    "#121212",
+    "#f2f0bc",
+    "#2c2422",
+    "#db9d6d",
+    "#9a5745"
+   ],
+   "palette_share": [
+    0.374,
+    0.314,
+    0.139,
+    0.094,
+    0.08
+   ],
+   "share_red": 0.0755,
+   "share_orange": 0.0927,
+   "share_yellow": 0.0452,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.2897,
+   "share_gray": 0.0156,
+   "share_black": 0.4814
+  },
+  {
+   "id": "USSR_04",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Napoleon Was Cold in Russia, Hitler Will Be Hot",
+   "mean_sat": 0.106,
+   "mean_val": 0.694,
+   "colorfulness": 0.106,
+   "dom_hue": 0.977,
+   "palette": [
+    "#beb2ae",
+    "#aea5a0",
+    "#cfc2be",
+    "#8b8683",
+    "#68363d"
+   ],
+   "palette_share": [
+    0.366,
+    0.272,
+    0.179,
+    0.099,
+    0.085
+   ],
+   "share_red": 0.0335,
+   "share_orange": 0.0,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0044,
+   "share_white": 0.1758,
+   "share_gray": 0.7742,
+   "share_black": 0.0121
+  },
+  {
+   "id": "USSR_05",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Blood for Blood! Death for Death!",
+   "mean_sat": 0.445,
+   "mean_val": 0.743,
+   "colorfulness": 0.328,
+   "dom_hue": 0.024,
+   "palette": [
+    "#eaa661",
+    "#d35c48",
+    "#654e42",
+    "#a1927c",
+    "#e4d1b7"
+   ],
+   "palette_share": [
+    0.262,
+    0.256,
+    0.218,
+    0.134,
+    0.131
+   ],
+   "share_red": 0.2984,
+   "share_orange": 0.3632,
+   "share_yellow": 0.0644,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0854,
+   "share_gray": 0.1795,
+   "share_black": 0.0092
+  },
+  {
+   "id": "USSR_06",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Warrior, Avenge! (TASS Window No. 714)",
+   "mean_sat": 0.281,
+   "mean_val": 0.614,
+   "colorfulness": 0.127,
+   "dom_hue": 0.048,
+   "palette": [
+    "#ecdac9",
+    "#100b09",
+    "#cbab8f",
+    "#4e3e39",
+    "#96765f"
+   ],
+   "palette_share": [
+    0.478,
+    0.26,
+    0.099,
+    0.083,
+    0.079
+   ],
+   "share_red": 0.0103,
+   "share_orange": 0.1351,
+   "share_yellow": 0.0039,
+   "share_green": 0.0,
+   "share_blue": 0.0145,
+   "share_purple": 0.0,
+   "share_white": 0.4837,
+   "share_gray": 0.0856,
+   "share_black": 0.2669
+  },
+  {
+   "id": "USSR_07",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Death to the Invaders! (TASS Window No. 425)",
+   "mean_sat": 0.248,
+   "mean_val": 0.866,
+   "colorfulness": 0.179,
+   "dom_hue": 0.025,
+   "palette": [
+    "#f6e3ce",
+    "#efdcc9",
+    "#6e1f11",
+    "#926852",
+    "#c6a78a"
+   ],
+   "palette_share": [
+    0.464,
+    0.324,
+    0.112,
+    0.063,
+    0.037
+   ],
+   "share_red": 0.0979,
+   "share_orange": 0.0313,
+   "share_yellow": 0.011,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.791,
+   "share_gray": 0.0461,
+   "share_black": 0.0226
+  },
+  {
+   "id": "USSR_08",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "German Circus: Hitler and Company (TASS Window No. 468)",
+   "mean_sat": 0.302,
+   "mean_val": 0.797,
+   "colorfulness": 0.182,
+   "dom_hue": 0.048,
+   "palette": [
+    "#f6e3cf",
+    "#b77a61",
+    "#4d332a",
+    "#bba58d",
+    "#dac2a5"
+   ],
+   "palette_share": [
+    0.457,
+    0.32,
+    0.108,
+    0.063,
+    0.052
+   ],
+   "share_red": 0.0473,
+   "share_orange": 0.3143,
+   "share_yellow": 0.0182,
+   "share_green": 0.0003,
+   "share_blue": 0.0102,
+   "share_purple": 0.0002,
+   "share_white": 0.4898,
+   "share_gray": 0.0882,
+   "share_black": 0.0315
+  },
+  {
+   "id": "USSR_09",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Tender Papa",
+   "mean_sat": 0.246,
+   "mean_val": 0.756,
+   "colorfulness": 0.18,
+   "dom_hue": 0.086,
+   "palette": [
+    "#f2e0cd",
+    "#241a16",
+    "#725e5d",
+    "#f2cf79",
+    "#b19b81"
+   ],
+   "palette_share": [
+    0.565,
+    0.154,
+    0.117,
+    0.093,
+    0.072
+   ],
+   "share_red": 0.0276,
+   "share_orange": 0.069,
+   "share_yellow": 0.086,
+   "share_green": 0.0009,
+   "share_blue": 0.0093,
+   "share_purple": 0.0,
+   "share_white": 0.5629,
+   "share_gray": 0.111,
+   "share_black": 0.1332
+  },
+  {
+   "id": "USSR_10",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Robots of Destruction (The Transformation of the Fritzes, TASS Window No. 640)",
+   "mean_sat": 0.202,
+   "mean_val": 0.763,
+   "colorfulness": 0.122,
+   "dom_hue": 0.092,
+   "palette": [
+    "#efdec9",
+    "#b9b4a5",
+    "#85796b",
+    "#312018",
+    "#e2bd81"
+   ],
+   "palette_share": [
+    0.489,
+    0.267,
+    0.123,
+    0.096,
+    0.025
+   ],
+   "share_red": 0.0067,
+   "share_orange": 0.0529,
+   "share_yellow": 0.0228,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.5154,
+   "share_gray": 0.3432,
+   "share_black": 0.059
+  },
+  {
+   "id": "USSR_11",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "A Chatterbox Is a Find for a Spy (TASS Window No. 13)",
+   "mean_sat": 0.213,
+   "mean_val": 0.857,
+   "colorfulness": 0.168,
+   "dom_hue": 0.093,
+   "palette": [
+    "#f2e6d7",
+    "#c79aa2",
+    "#934d6d",
+    "#1a0f4f",
+    "#fdfbfa"
+   ],
+   "palette_share": [
+    0.707,
+    0.1,
+    0.095,
+    0.074,
+    0.024
+   ],
+   "share_red": 0.0706,
+   "share_orange": 0.0116,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0544,
+   "share_purple": 0.049,
+   "share_white": 0.7629,
+   "share_gray": 0.0394,
+   "share_black": 0.0121
+  },
+  {
+   "id": "USSR_12",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Fascism Is the Enemy of Humanity: Death to Fascism!",
+   "mean_sat": 0.337,
+   "mean_val": 0.787,
+   "colorfulness": 0.181,
+   "dom_hue": 0.106,
+   "palette": [
+    "#f4daad",
+    "#e1c9a0",
+    "#2d241a",
+    "#92552c",
+    "#9e8d67"
+   ],
+   "palette_share": [
+    0.549,
+    0.156,
+    0.125,
+    0.092,
+    0.078
+   ],
+   "share_red": 0.0047,
+   "share_orange": 0.1026,
+   "share_yellow": 0.5103,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.209,
+   "share_gray": 0.0875,
+   "share_black": 0.086
+  },
+  {
+   "id": "USSR_13",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Everything for the Front! Everything for Victory!",
+   "mean_sat": 0.407,
+   "mean_val": 0.481,
+   "colorfulness": 0.366,
+   "dom_hue": 0.023,
+   "palette": [
+    "#0f0d0a",
+    "#d5341a",
+    "#473f33",
+    "#e6bf9b",
+    "#847560"
+   ],
+   "palette_share": [
+    0.26,
+    0.22,
+    0.214,
+    0.163,
+    0.143
+   ],
+   "share_red": 0.2239,
+   "share_orange": 0.1426,
+   "share_yellow": 0.0991,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0426,
+   "share_gray": 0.1806,
+   "share_black": 0.3113
+  },
+  {
+   "id": "USSR_14",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Nowhere for the Monster to Hide",
+   "mean_sat": 0.102,
+   "mean_val": 0.552,
+   "colorfulness": 0.096,
+   "dom_hue": 0.096,
+   "palette": [
+    "#454546",
+    "#edd9be",
+    "#5c5b5b",
+    "#85837b",
+    "#bdb29e"
+   ],
+   "palette_share": [
+    0.261,
+    0.258,
+    0.236,
+    0.153,
+    0.092
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.0108,
+   "share_yellow": 0.0011,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.2897,
+   "share_gray": 0.6803,
+   "share_black": 0.018
+  },
+  {
+   "id": "USSR_15",
+   "country": "Soviet Union",
+   "bloc": "Allied",
+   "title": "Hitler's Criminals Won't Escape Punishment! (TASS Window No. 857)",
+   "mean_sat": 0.293,
+   "mean_val": 0.445,
+   "colorfulness": 0.115,
+   "dom_hue": 0.079,
+   "palette": [
+    "#6f5b49",
+    "#514236",
+    "#a39b94",
+    "#977c61",
+    "#2e251f"
+   ],
+   "palette_share": [
+    0.272,
+    0.24,
+    0.187,
+    0.177,
+    0.123
+   ],
+   "share_red": 0.0133,
+   "share_orange": 0.4044,
+   "share_yellow": 0.0422,
+   "share_green": 0.0001,
+   "share_blue": 0.005,
+   "share_purple": 0.0002,
+   "share_white": 0.0,
+   "share_gray": 0.4485,
+   "share_black": 0.0862
+  },
+  {
+   "id": "Germany_01",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "Victory or Bolshevism (Sieg oder Bolschewismus)",
+   "mean_sat": 0.271,
+   "mean_val": 0.541,
+   "colorfulness": 0.164,
+   "dom_hue": 0.088,
+   "palette": [
+    "#3f3a34",
+    "#cfb496",
+    "#ad8b73",
+    "#776252",
+    "#c75a58"
+   ],
+   "palette_share": [
+    0.333,
+    0.255,
+    0.199,
+    0.165,
+    0.049
+   ],
+   "share_red": 0.0666,
+   "share_orange": 0.3088,
+   "share_yellow": 0.0475,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.1495,
+   "share_gray": 0.3313,
+   "share_black": 0.0963
+  },
+  {
+   "id": "Germany_02",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "Behind the Enemy Powers: the Jew",
+   "mean_sat": 0.637,
+   "mean_val": 0.526,
+   "colorfulness": 0.368,
+   "dom_hue": 0.024,
+   "palette": [
+    "#07111e",
+    "#741c18",
+    "#736671",
+    "#b92f18",
+    "#dbb491"
+   ],
+   "palette_share": [
+    0.212,
+    0.212,
+    0.2,
+    0.193,
+    0.182
+   ],
+   "share_red": 0.4096,
+   "share_orange": 0.0645,
+   "share_yellow": 0.0261,
+   "share_green": 0.0,
+   "share_blue": 0.0922,
+   "share_purple": 0.0004,
+   "share_white": 0.1012,
+   "share_gray": 0.1398,
+   "share_black": 0.1663
+  },
+  {
+   "id": "Germany_03",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "As We Fight, You Work for Victory!",
+   "mean_sat": 0.463,
+   "mean_val": 0.456,
+   "colorfulness": 0.228,
+   "dom_hue": 0.07,
+   "palette": [
+    "#3d342c",
+    "#644732",
+    "#bc8e4e",
+    "#906139",
+    "#c24e34"
+   ],
+   "palette_share": [
+    0.359,
+    0.227,
+    0.194,
+    0.162,
+    0.058
+   ],
+   "share_red": 0.0649,
+   "share_orange": 0.6264,
+   "share_yellow": 0.1101,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0,
+   "share_gray": 0.0684,
+   "share_black": 0.1302
+  },
+  {
+   "id": "Germany_04",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "Germany's Victory, Europe's Freedom",
+   "mean_sat": 0.274,
+   "mean_val": 0.477,
+   "colorfulness": 0.17,
+   "dom_hue": 0.848,
+   "palette": [
+    "#211620",
+    "#e7e7e6",
+    "#7e8a92",
+    "#594a4c",
+    "#c76b47"
+   ],
+   "palette_share": [
+    0.429,
+    0.272,
+    0.116,
+    0.116,
+    0.066
+   ],
+   "share_red": 0.0751,
+   "share_orange": 0.0139,
+   "share_yellow": 0.0326,
+   "share_green": 0.0001,
+   "share_blue": 0.0377,
+   "share_purple": 0.0016,
+   "share_white": 0.2626,
+   "share_gray": 0.1692,
+   "share_black": 0.4073
+  },
+  {
+   "id": "Germany_05",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "One People, One Reich, One F\u00fchrer",
+   "mean_sat": 0.465,
+   "mean_val": 0.447,
+   "colorfulness": 0.167,
+   "dom_hue": 0.06,
+   "palette": [
+    "#533a2c",
+    "#825135",
+    "#33271e",
+    "#d2b38d",
+    "#a77250"
+   ],
+   "palette_share": [
+    0.381,
+    0.212,
+    0.167,
+    0.126,
+    0.113
+   ],
+   "share_red": 0.0156,
+   "share_orange": 0.7543,
+   "share_yellow": 0.0234,
+   "share_green": 0.0,
+   "share_blue": 0.0001,
+   "share_purple": 0.0007,
+   "share_white": 0.0333,
+   "share_gray": 0.0624,
+   "share_black": 0.1104
+  },
+  {
+   "id": "Germany_06",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "The Subhuman (Der Untermensch)",
+   "mean_sat": 0.372,
+   "mean_val": 0.376,
+   "colorfulness": 0.254,
+   "dom_hue": 0.233,
+   "palette": [
+    "#151712",
+    "#4b4133",
+    "#d5bbb2",
+    "#938171",
+    "#d83108"
+   ],
+   "palette_share": [
+    0.43,
+    0.209,
+    0.152,
+    0.133,
+    0.076
+   ],
+   "share_red": 0.076,
+   "share_orange": 0.0813,
+   "share_yellow": 0.0814,
+   "share_green": 0.0031,
+   "share_blue": 0.0008,
+   "share_purple": 0.0001,
+   "share_white": 0.1111,
+   "share_gray": 0.1877,
+   "share_black": 0.4585
+  },
+  {
+   "id": "Germany_07",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "Careful in Conversation! Fighting Is Deed, Talking Is Treason",
+   "mean_sat": 0.307,
+   "mean_val": 0.303,
+   "colorfulness": 0.129,
+   "dom_hue": 0.026,
+   "palette": [
+    "#352a28",
+    "#211717",
+    "#5b4c3e",
+    "#e3bf8f",
+    "#9a7e5d"
+   ],
+   "palette_share": [
+    0.453,
+    0.215,
+    0.184,
+    0.079,
+    0.069
+   ],
+   "share_red": 0.019,
+   "share_orange": 0.2364,
+   "share_yellow": 0.0278,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0144,
+   "share_gray": 0.1833,
+   "share_black": 0.5191
+  },
+  {
+   "id": "Germany_08",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "Caution! Duty of Silence!",
+   "mean_sat": 0.314,
+   "mean_val": 0.37,
+   "colorfulness": 0.231,
+   "dom_hue": 0.083,
+   "palette": [
+    "#171411",
+    "#cbbb93",
+    "#a41a05",
+    "#988c67",
+    "#5a523e"
+   ],
+   "palette_share": [
+    0.529,
+    0.255,
+    0.085,
+    0.066,
+    0.064
+   ],
+   "share_red": 0.0959,
+   "share_orange": 0.0023,
+   "share_yellow": 0.293,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0018,
+   "share_gray": 0.0873,
+   "share_black": 0.5197
+  },
+  {
+   "id": "Germany_09",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "The Front Soldier Watches Your Sacrifice (Winter Relief)",
+   "mean_sat": 0.289,
+   "mean_val": 0.746,
+   "colorfulness": 0.204,
+   "dom_hue": 0.046,
+   "palette": [
+    "#e4c9b4",
+    "#cdb49d",
+    "#af9781",
+    "#974b2e",
+    "#7d6d5c"
+   ],
+   "palette_share": [
+    0.377,
+    0.175,
+    0.172,
+    0.14,
+    0.136
+   ],
+   "share_red": 0.021,
+   "share_orange": 0.2513,
+   "share_yellow": 0.0072,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.4584,
+   "share_gray": 0.25,
+   "share_black": 0.0121
+  },
+  {
+   "id": "Germany_10",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "Air Defence! (Luftschutz)",
+   "mean_sat": 0.411,
+   "mean_val": 0.546,
+   "colorfulness": 0.203,
+   "dom_hue": 0.972,
+   "palette": [
+    "#f1e2cb",
+    "#221013",
+    "#2b3e7d",
+    "#663828",
+    "#9e8376"
+   ],
+   "palette_share": [
+    0.335,
+    0.301,
+    0.163,
+    0.104,
+    0.097
+   ],
+   "share_red": 0.095,
+   "share_orange": 0.0955,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.1728,
+   "share_purple": 0.0003,
+   "share_white": 0.3271,
+   "share_gray": 0.0564,
+   "share_black": 0.2528
+  },
+  {
+   "id": "Germany_11",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "Abandoned Populations, Trust the German Soldier",
+   "mean_sat": 0.162,
+   "mean_val": 0.565,
+   "colorfulness": 0.101,
+   "dom_hue": 0.083,
+   "palette": [
+    "#928170",
+    "#615c57",
+    "#b2a392",
+    "#dbcdc0",
+    "#333333"
+   ],
+   "palette_share": [
+    0.318,
+    0.195,
+    0.194,
+    0.17,
+    0.124
+   ],
+   "share_red": 0.0017,
+   "share_orange": 0.0885,
+   "share_yellow": 0.0072,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.1762,
+   "share_gray": 0.6626,
+   "share_black": 0.064
+  },
+  {
+   "id": "Germany_12",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "Fight Bolshevism in the Waffen-SS (Dutch)",
+   "mean_sat": 0.36,
+   "mean_val": 0.448,
+   "colorfulness": 0.176,
+   "dom_hue": 0.072,
+   "palette": [
+    "#473629",
+    "#313d6e",
+    "#b5ac98",
+    "#687485",
+    "#846d4d"
+   ],
+   "palette_share": [
+    0.363,
+    0.226,
+    0.174,
+    0.133,
+    0.104
+   ],
+   "share_red": 0.0682,
+   "share_orange": 0.077,
+   "share_yellow": 0.0838,
+   "share_green": 0.0,
+   "share_blue": 0.2707,
+   "share_purple": 0.0,
+   "share_white": 0.0488,
+   "share_gray": 0.375,
+   "share_black": 0.0763
+  },
+  {
+   "id": "Germany_13",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "Jews, Lice, Typhus",
+   "mean_sat": 0.233,
+   "mean_val": 0.369,
+   "colorfulness": 0.141,
+   "dom_hue": 0.104,
+   "palette": [
+    "#201d18",
+    "#3a3630",
+    "#cbc79d",
+    "#605548",
+    "#868a77"
+   ],
+   "palette_share": [
+    0.279,
+    0.269,
+    0.177,
+    0.158,
+    0.117
+   ],
+   "share_red": 0.0032,
+   "share_orange": 0.0301,
+   "share_yellow": 0.0973,
+   "share_green": 0.0004,
+   "share_blue": 0.0266,
+   "share_purple": 0.0,
+   "share_white": 0.0701,
+   "share_gray": 0.3822,
+   "share_black": 0.3903
+  },
+  {
+   "id": "Germany_14",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "Scourge of Humanity (Bicz ludzko\u015bci)",
+   "mean_sat": 0.436,
+   "mean_val": 0.533,
+   "colorfulness": 0.265,
+   "dom_hue": 0.992,
+   "palette": [
+    "#a43b40",
+    "#483f39",
+    "#bda37d",
+    "#704d45",
+    "#a77461"
+   ],
+   "palette_share": [
+    0.428,
+    0.293,
+    0.116,
+    0.093,
+    0.069
+   ],
+   "share_red": 0.5555,
+   "share_orange": 0.0852,
+   "share_yellow": 0.0939,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0003,
+   "share_gray": 0.2511,
+   "share_black": 0.014
+  },
+  {
+   "id": "Germany_15",
+   "country": "Germany",
+   "bloc": "Axis",
+   "title": "Anglo-American New Year's Gift to the Greeks",
+   "mean_sat": 0.246,
+   "mean_val": 0.501,
+   "colorfulness": 0.201,
+   "dom_hue": 0.01,
+   "palette": [
+    "#a8a09b",
+    "#2d2a30",
+    "#a1544f",
+    "#656365",
+    "#45719b"
+   ],
+   "palette_share": [
+    0.302,
+    0.256,
+    0.185,
+    0.137,
+    0.12
+   ],
+   "share_red": 0.1988,
+   "share_orange": 0.0024,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.1273,
+   "share_purple": 0.0,
+   "share_white": 0.0016,
+   "share_gray": 0.4975,
+   "share_black": 0.1725
+  },
+  {
+   "id": "Italy_01",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "The Jewish Bolshevik Defends America",
+   "mean_sat": 0.173,
+   "mean_val": 0.439,
+   "colorfulness": 0.084,
+   "dom_hue": 0.033,
+   "palette": [
+    "#271f1d",
+    "#877a74",
+    "#aea7a2",
+    "#574d48",
+    "#e1dcd2"
+   ],
+   "palette_share": [
+    0.368,
+    0.179,
+    0.168,
+    0.155,
+    0.13
+   ],
+   "share_red": 0.0209,
+   "share_orange": 0.0896,
+   "share_yellow": 0.0002,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.13,
+   "share_gray": 0.4103,
+   "share_black": 0.349
+  },
+  {
+   "id": "Italy_02",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "The 'Liberators' Loot a Church",
+   "mean_sat": 0.169,
+   "mean_val": 0.539,
+   "colorfulness": 0.08,
+   "dom_hue": 0.09,
+   "palette": [
+    "#504a43",
+    "#6b6054",
+    "#d6c6ab",
+    "#9d8d77",
+    "#e7e6e4"
+   ],
+   "palette_share": [
+    0.336,
+    0.246,
+    0.16,
+    0.14,
+    0.117
+   ],
+   "share_red": 0.0037,
+   "share_orange": 0.0548,
+   "share_yellow": 0.0235,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.251,
+   "share_gray": 0.6669,
+   "share_black": 0.0001
+  },
+  {
+   "id": "Italy_03",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "Defend Her! She Could Be Your Mother, Your Wife, Your Sister, Your Daughter",
+   "mean_sat": 0.459,
+   "mean_val": 0.643,
+   "colorfulness": 0.199,
+   "dom_hue": 0.022,
+   "palette": [
+    "#f6daaf",
+    "#271310",
+    "#d6a77b",
+    "#562f26",
+    "#a56445"
+   ],
+   "palette_share": [
+    0.341,
+    0.216,
+    0.178,
+    0.144,
+    0.122
+   ],
+   "share_red": 0.1401,
+   "share_orange": 0.3864,
+   "share_yellow": 0.1037,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.1669,
+   "share_gray": 0.011,
+   "share_black": 0.192
+  },
+  {
+   "id": "Italy_04",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "On Them Falls the Blame!",
+   "mean_sat": 0.221,
+   "mean_val": 0.573,
+   "colorfulness": 0.122,
+   "dom_hue": 0.034,
+   "palette": [
+    "#514541",
+    "#e7dccf",
+    "#76574f",
+    "#907d6b",
+    "#b49e81"
+   ],
+   "palette_share": [
+    0.269,
+    0.21,
+    0.208,
+    0.162,
+    0.152
+   ],
+   "share_red": 0.1436,
+   "share_orange": 0.1244,
+   "share_yellow": 0.0293,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.2169,
+   "share_gray": 0.4852,
+   "share_black": 0.0006
+  },
+  {
+   "id": "Italy_05",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "They Shall Not Prevail",
+   "mean_sat": 0.315,
+   "mean_val": 0.605,
+   "colorfulness": 0.153,
+   "dom_hue": 0.991,
+   "palette": [
+    "#674244",
+    "#d7c19f",
+    "#856c56",
+    "#ac8f73",
+    "#e6e4e3"
+   ],
+   "palette_share": [
+    0.382,
+    0.268,
+    0.168,
+    0.128,
+    0.053
+   ],
+   "share_red": 0.2908,
+   "share_orange": 0.1042,
+   "share_yellow": 0.1677,
+   "share_green": 0.0001,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.221,
+   "share_gray": 0.2161,
+   "share_black": 0.0
+  },
+  {
+   "id": "Italy_06",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "London",
+   "mean_sat": 0.242,
+   "mean_val": 0.55,
+   "colorfulness": 0.13,
+   "dom_hue": 0.035,
+   "palette": [
+    "#8e7d6c",
+    "#7b5950",
+    "#4d403a",
+    "#d9cfbc",
+    "#b2a98d"
+   ],
+   "palette_share": [
+    0.278,
+    0.253,
+    0.207,
+    0.162,
+    0.1
+   ],
+   "share_red": 0.1317,
+   "share_orange": 0.202,
+   "share_yellow": 0.0132,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.1668,
+   "share_gray": 0.4863,
+   "share_black": 0.0
+  },
+  {
+   "id": "Italy_07",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "I Accuse (Acuso)",
+   "mean_sat": 0.396,
+   "mean_val": 0.606,
+   "colorfulness": 0.296,
+   "dom_hue": 0.026,
+   "palette": [
+    "#be513d",
+    "#3c3632",
+    "#cf8f75",
+    "#d6cab0",
+    "#6b666e"
+   ],
+   "palette_share": [
+    0.336,
+    0.314,
+    0.206,
+    0.119,
+    0.024
+   ],
+   "share_red": 0.3741,
+   "share_orange": 0.1942,
+   "share_yellow": 0.0315,
+   "share_green": 0.0,
+   "share_blue": 0.01,
+   "share_purple": 0.0,
+   "share_white": 0.0937,
+   "share_gray": 0.176,
+   "share_black": 0.1204
+  },
+  {
+   "id": "Italy_08",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "For Every Traitor, for Every Saboteur",
+   "mean_sat": 0.23,
+   "mean_val": 0.571,
+   "colorfulness": 0.159,
+   "dom_hue": 0.056,
+   "palette": [
+    "#e0d7ba",
+    "#5a5147",
+    "#3c3836",
+    "#a79874",
+    "#93654e"
+   ],
+   "palette_share": [
+    0.282,
+    0.193,
+    0.189,
+    0.177,
+    0.159
+   ],
+   "share_red": 0.0659,
+   "share_orange": 0.0894,
+   "share_yellow": 0.149,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.2789,
+   "share_gray": 0.3377,
+   "share_black": 0.079
+  },
+  {
+   "id": "Italy_09",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "Hold On! The Hour of Atonement for the Anti-Europe Is About to Strike",
+   "mean_sat": 0.215,
+   "mean_val": 0.572,
+   "colorfulness": 0.12,
+   "dom_hue": 0.086,
+   "palette": [
+    "#80705f",
+    "#5d564c",
+    "#a39478",
+    "#cbbb9e",
+    "#e6e2df"
+   ],
+   "palette_share": [
+    0.29,
+    0.264,
+    0.206,
+    0.195,
+    0.046
+   ],
+   "share_red": 0.0233,
+   "share_orange": 0.206,
+   "share_yellow": 0.0657,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.1617,
+   "share_gray": 0.5433,
+   "share_black": 0.0
+  },
+  {
+   "id": "Italy_10",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "Do Not Betray My Son",
+   "mean_sat": 0.342,
+   "mean_val": 0.601,
+   "colorfulness": 0.3,
+   "dom_hue": 0.019,
+   "palette": [
+    "#c35345",
+    "#343031",
+    "#d99381",
+    "#dcccba",
+    "#645052"
+   ],
+   "palette_share": [
+    0.329,
+    0.323,
+    0.181,
+    0.13,
+    0.037
+   ],
+   "share_red": 0.5091,
+   "share_orange": 0.0293,
+   "share_yellow": 0.0027,
+   "share_green": 0.0,
+   "share_blue": 0.0093,
+   "share_purple": 0.0,
+   "share_white": 0.1274,
+   "share_gray": 0.0523,
+   "share_black": 0.27
+  },
+  {
+   "id": "Italy_11",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "Be Quiet! The Enemy Is Listening (Tacete!)",
+   "mean_sat": 0.589,
+   "mean_val": 0.339,
+   "colorfulness": 0.168,
+   "dom_hue": 0.037,
+   "palette": [
+    "#150703",
+    "#54340f",
+    "#3a3a2c",
+    "#c8b185",
+    "#886540"
+   ],
+   "palette_share": [
+    0.315,
+    0.219,
+    0.171,
+    0.157,
+    0.139
+   ],
+   "share_red": 0.0069,
+   "share_orange": 0.3117,
+   "share_yellow": 0.208,
+   "share_green": 0.0011,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0199,
+   "share_gray": 0.0676,
+   "share_black": 0.3847
+  },
+  {
+   "id": "Italy_12",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "Germany Really Is Your Friend",
+   "mean_sat": 0.215,
+   "mean_val": 0.552,
+   "colorfulness": 0.123,
+   "dom_hue": 0.118,
+   "palette": [
+    "#eff0e5",
+    "#171719",
+    "#43433f",
+    "#837961",
+    "#ccbc92"
+   ],
+   "palette_share": [
+    0.268,
+    0.216,
+    0.184,
+    0.174,
+    0.158
+   ],
+   "share_red": 0.0008,
+   "share_orange": 0.0993,
+   "share_yellow": 0.0963,
+   "share_green": 0.0001,
+   "share_blue": 0.0261,
+   "share_purple": 0.0,
+   "share_white": 0.3049,
+   "share_gray": 0.2403,
+   "share_black": 0.2322
+  },
+  {
+   "id": "Italy_13",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "Tripartite Pact",
+   "mean_sat": 0.316,
+   "mean_val": 0.612,
+   "colorfulness": 0.25,
+   "dom_hue": 0.034,
+   "palette": [
+    "#a1ab9e",
+    "#6c6f60",
+    "#372720",
+    "#eaefeb",
+    "#b9482b"
+   ],
+   "palette_share": [
+    0.241,
+    0.215,
+    0.204,
+    0.202,
+    0.137
+   ],
+   "share_red": 0.1464,
+   "share_orange": 0.1353,
+   "share_yellow": 0.0187,
+   "share_green": 0.0317,
+   "share_blue": 0.044,
+   "share_purple": 0.0,
+   "share_white": 0.2382,
+   "share_gray": 0.2951,
+   "share_black": 0.0907
+  },
+  {
+   "id": "Italy_14",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "The Inhuman Crimes of the 'Gangster Pilots'",
+   "mean_sat": 0.198,
+   "mean_val": 0.594,
+   "colorfulness": 0.093,
+   "dom_hue": 0.072,
+   "palette": [
+    "#c1c1ac",
+    "#3e3127",
+    "#6a6051",
+    "#9c927c",
+    "#fcfbf8"
+   ],
+   "palette_share": [
+    0.402,
+    0.184,
+    0.181,
+    0.181,
+    0.052
+   ],
+   "share_red": 0.0142,
+   "share_orange": 0.1272,
+   "share_yellow": 0.0379,
+   "share_green": 0.0001,
+   "share_blue": 0.0021,
+   "share_purple": 0.0,
+   "share_white": 0.2242,
+   "share_gray": 0.5262,
+   "share_black": 0.0682
+  },
+  {
+   "id": "Italy_15",
+   "country": "Italy",
+   "bloc": "Axis",
+   "title": "The Tenth Calls You! (Decima MAS)",
+   "mean_sat": 0.197,
+   "mean_val": 0.605,
+   "colorfulness": 0.136,
+   "dom_hue": 0.598,
+   "palette": [
+    "#aca7a3",
+    "#84737d",
+    "#465263",
+    "#c1ccd0",
+    "#5c8d9a"
+   ],
+   "palette_share": [
+    0.283,
+    0.249,
+    0.217,
+    0.168,
+    0.082
+   ],
+   "share_red": 0.0233,
+   "share_orange": 0.0004,
+   "share_yellow": 0.0001,
+   "share_green": 0.0,
+   "share_blue": 0.1782,
+   "share_purple": 0.0046,
+   "share_white": 0.1381,
+   "share_gray": 0.6553,
+   "share_black": 0.0
+  },
+  {
+   "id": "Japan_01",
+   "country": "Japan",
+   "bloc": "Axis",
+   "title": "Oppose Communism, Overthrow Chiang, Save the Nation",
+   "mean_sat": 0.0,
+   "mean_val": 0.631,
+   "colorfulness": 0.0,
+   "dom_hue": 0.0,
+   "palette": [
+    "#dddddd",
+    "#404040",
+    "#9d9d9d",
+    "#c0c0c0",
+    "#6f6f6f"
+   ],
+   "palette_share": [
+    0.346,
+    0.194,
+    0.169,
+    0.156,
+    0.135
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.0,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.3944,
+   "share_gray": 0.5517,
+   "share_black": 0.054
+  },
+  {
+   "id": "Japan_02",
+   "country": "Japan",
+   "bloc": "Axis",
+   "title": "Household Air Defence Preparations",
+   "mean_sat": 0.301,
+   "mean_val": 0.625,
+   "colorfulness": 0.165,
+   "dom_hue": 0.026,
+   "palette": [
+    "#beaca9",
+    "#bca58b",
+    "#9e7a63",
+    "#74433a",
+    "#32181e"
+   ],
+   "palette_share": [
+    0.298,
+    0.278,
+    0.169,
+    0.152,
+    0.103
+   ],
+   "share_red": 0.1224,
+   "share_orange": 0.1525,
+   "share_yellow": 0.1329,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0014,
+   "share_white": 0.0176,
+   "share_gray": 0.5121,
+   "share_black": 0.061
+  },
+  {
+   "id": "Japan_03",
+   "country": "Japan",
+   "bloc": "Axis",
+   "title": "Luxury Is the Enemy!",
+   "mean_sat": 0.0,
+   "mean_val": 0.476,
+   "colorfulness": 0.0,
+   "dom_hue": 0.0,
+   "palette": [
+    "#262626",
+    "#cbcbcb",
+    "#aaaaaa",
+    "#767676",
+    "#4c4c4c"
+   ],
+   "palette_share": [
+    0.25,
+    0.236,
+    0.182,
+    0.174,
+    0.158
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.0,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.1523,
+   "share_gray": 0.6026,
+   "share_black": 0.245
+  },
+  {
+   "id": "Japan_04",
+   "country": "Japan",
+   "bloc": "Axis",
+   "title": "Roosevelt as a Demon (Manga cover, August 1943)",
+   "mean_sat": 0.305,
+   "mean_val": 0.621,
+   "colorfulness": 0.191,
+   "dom_hue": 0.585,
+   "palette": [
+    "#d8d2c8",
+    "#355678",
+    "#b9a79b",
+    "#313644",
+    "#95534e"
+   ],
+   "palette_share": [
+    0.31,
+    0.269,
+    0.173,
+    0.136,
+    0.112
+   ],
+   "share_red": 0.1135,
+   "share_orange": 0.0012,
+   "share_yellow": 0.0061,
+   "share_green": 0.0,
+   "share_blue": 0.3287,
+   "share_purple": 0.002,
+   "share_white": 0.322,
+   "share_gray": 0.2,
+   "share_black": 0.0265
+  },
+  {
+   "id": "Japan_05",
+   "country": "Japan",
+   "bloc": "Axis",
+   "title": "Learn! Use! The Japanese Language!",
+   "mean_sat": 0.602,
+   "mean_val": 0.817,
+   "colorfulness": 0.354,
+   "dom_hue": 0.121,
+   "palette": [
+    "#e6ba47",
+    "#e96e4a",
+    "#eed16d",
+    "#69583d",
+    "#b08d4d"
+   ],
+   "palette_share": [
+    0.348,
+    0.211,
+    0.203,
+    0.161,
+    0.077
+   ],
+   "share_red": 0.1295,
+   "share_orange": 0.2155,
+   "share_yellow": 0.6538,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0001,
+   "share_gray": 0.0011,
+   "share_black": 0.0
+  },
+  {
+   "id": "Japan_06",
+   "country": "Japan",
+   "bloc": "Axis",
+   "title": "From Planting to Harvest",
+   "mean_sat": 0.275,
+   "mean_val": 0.546,
+   "colorfulness": 0.163,
+   "dom_hue": 0.054,
+   "palette": [
+    "#cebfa4",
+    "#af987f",
+    "#161312",
+    "#93654f",
+    "#4e453b"
+   ],
+   "palette_share": [
+    0.275,
+    0.242,
+    0.172,
+    0.171,
+    0.14
+   ],
+   "share_red": 0.0702,
+   "share_orange": 0.1207,
+   "share_yellow": 0.0771,
+   "share_green": 0.0004,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.2133,
+   "share_gray": 0.3296,
+   "share_black": 0.1887
+  },
+  {
+   "id": "Japan_07",
+   "country": "Japan",
+   "bloc": "Axis",
+   "title": "Protect Military Secrets",
+   "mean_sat": 0.581,
+   "mean_val": 0.601,
+   "colorfulness": 0.269,
+   "dom_hue": 0.135,
+   "palette": [
+    "#9a852a",
+    "#42311d",
+    "#d4c5ad",
+    "#a89678",
+    "#c66b2e"
+   ],
+   "palette_share": [
+    0.539,
+    0.156,
+    0.132,
+    0.091,
+    0.082
+   ],
+   "share_red": 0.0136,
+   "share_orange": 0.1472,
+   "share_yellow": 0.585,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0943,
+   "share_gray": 0.0904,
+   "share_black": 0.0695
+  },
+  {
+   "id": "Japan_08",
+   "country": "Japan",
+   "bloc": "Axis",
+   "title": "Ogre Removing the Roosevelt Mask (Manga, October 1944)",
+   "mean_sat": 0.021,
+   "mean_val": 0.784,
+   "colorfulness": 0.008,
+   "dom_hue": 0.778,
+   "palette": [
+    "#fbfbfb",
+    "#222023",
+    "#5b595c",
+    "#cac9cb",
+    "#969597"
+   ],
+   "palette_share": [
+    0.619,
+    0.111,
+    0.097,
+    0.09,
+    0.083
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.0,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.6732,
+   "share_gray": 0.2295,
+   "share_black": 0.0974
+  },
+  {
+   "id": "Japan_09",
+   "country": "Japan",
+   "bloc": "Axis",
+   "title": "Let's Win the Greater East Asia War!",
+   "mean_sat": 0.316,
+   "mean_val": 0.734,
+   "colorfulness": 0.174,
+   "dom_hue": 0.061,
+   "palette": [
+    "#eadbb7",
+    "#d4c4a0",
+    "#9f6645",
+    "#322919",
+    "#ab9575"
+   ],
+   "palette_share": [
+    0.386,
+    0.217,
+    0.161,
+    0.128,
+    0.108
+   ],
+   "share_red": 0.0213,
+   "share_orange": 0.1202,
+   "share_yellow": 0.1301,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.5602,
+   "share_gray": 0.0821,
+   "share_black": 0.0861
+  },
+  {
+   "id": "Japan_10",
+   "country": "Japan",
+   "bloc": "Axis",
+   "title": "Three Girls Revitalising Asia",
+   "mean_sat": 0.256,
+   "mean_val": 0.719,
+   "colorfulness": 0.185,
+   "dom_hue": 0.071,
+   "palette": [
+    "#dbc7b6",
+    "#cea485",
+    "#3c373b",
+    "#9b6e59",
+    "#748d9a"
+   ],
+   "palette_share": [
+    0.449,
+    0.261,
+    0.166,
+    0.08,
+    0.043
+   ],
+   "share_red": 0.0385,
+   "share_orange": 0.2082,
+   "share_yellow": 0.0375,
+   "share_green": 0.0016,
+   "share_blue": 0.0464,
+   "share_purple": 0.0007,
+   "share_white": 0.4518,
+   "share_gray": 0.1685,
+   "share_black": 0.0467
+  },
+  {
+   "id": "France_01",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "The Red Poster (L'Affiche rouge)",
+   "mean_sat": 0.335,
+   "mean_val": 0.546,
+   "colorfulness": 0.275,
+   "dom_hue": 0.007,
+   "palette": [
+    "#b74843",
+    "#403938",
+    "#dec5b5",
+    "#604b44",
+    "#7d6b5b"
+   ],
+   "palette_share": [
+    0.327,
+    0.291,
+    0.166,
+    0.13,
+    0.086
+   ],
+   "share_red": 0.3754,
+   "share_orange": 0.105,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0843,
+   "share_gray": 0.4005,
+   "share_black": 0.0347
+  },
+  {
+   "id": "France_02",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "National Revolution (P\u00e9tain portrait)",
+   "mean_sat": 0.39,
+   "mean_val": 0.85,
+   "colorfulness": 0.329,
+   "dom_hue": 0.092,
+   "palette": [
+    "#edd4b5",
+    "#64616a",
+    "#d49060",
+    "#f45229",
+    "#ebc294"
+   ],
+   "palette_share": [
+    0.515,
+    0.189,
+    0.101,
+    0.1,
+    0.096
+   ],
+   "share_red": 0.1556,
+   "share_orange": 0.2126,
+   "share_yellow": 0.0002,
+   "share_green": 0.0,
+   "share_blue": 0.0923,
+   "share_purple": 0.0,
+   "share_white": 0.5147,
+   "share_gray": 0.0245,
+   "share_black": 0.0
+  },
+  {
+   "id": "France_03",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "Murderers Always Return to the Scene of Their Crime",
+   "mean_sat": 0.436,
+   "mean_val": 0.538,
+   "colorfulness": 0.253,
+   "dom_hue": 0.053,
+   "palette": [
+    "#342a28",
+    "#9d5736",
+    "#c2854a",
+    "#5e3f32",
+    "#cbb992"
+   ],
+   "palette_share": [
+    0.238,
+    0.206,
+    0.2,
+    0.182,
+    0.175
+   ],
+   "share_red": 0.1722,
+   "share_orange": 0.3526,
+   "share_yellow": 0.167,
+   "share_green": 0.0001,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0707,
+   "share_gray": 0.1012,
+   "share_black": 0.1363
+  },
+  {
+   "id": "France_04",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "Thanks to the English... Our Way of the Cross",
+   "mean_sat": 0.235,
+   "mean_val": 0.652,
+   "colorfulness": 0.169,
+   "dom_hue": 0.066,
+   "palette": [
+    "#cda489",
+    "#2f292a",
+    "#ddc5b4",
+    "#906357",
+    "#e9e8eb"
+   ],
+   "palette_share": [
+    0.308,
+    0.239,
+    0.18,
+    0.144,
+    0.128
+   ],
+   "share_red": 0.0573,
+   "share_orange": 0.3787,
+   "share_yellow": 0.0003,
+   "share_green": 0.0,
+   "share_blue": 0.0005,
+   "share_purple": 0.0,
+   "share_white": 0.3032,
+   "share_gray": 0.0867,
+   "share_black": 0.1733
+  },
+  {
+   "id": "France_05",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "They Give Their Blood, Give Your Labour",
+   "mean_sat": 0.584,
+   "mean_val": 0.583,
+   "colorfulness": 0.315,
+   "dom_hue": 0.015,
+   "palette": [
+    "#92251a",
+    "#402d2a",
+    "#d39471",
+    "#bb4323",
+    "#815d48"
+   ],
+   "palette_share": [
+    0.236,
+    0.236,
+    0.236,
+    0.179,
+    0.113
+   ],
+   "share_red": 0.4244,
+   "share_orange": 0.4277,
+   "share_yellow": 0.0055,
+   "share_green": 0.0,
+   "share_blue": 0.003,
+   "share_purple": 0.0,
+   "share_white": 0.0158,
+   "share_gray": 0.0503,
+   "share_black": 0.0734
+  },
+  {
+   "id": "France_06",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "Heed the Marshal's Call: Join the LVF",
+   "mean_sat": 0.242,
+   "mean_val": 0.615,
+   "colorfulness": 0.187,
+   "dom_hue": 0.028,
+   "palette": [
+    "#b0a190",
+    "#8c8172",
+    "#a04330",
+    "#494649",
+    "#dddad7"
+   ],
+   "palette_share": [
+    0.377,
+    0.272,
+    0.149,
+    0.117,
+    0.086
+   ],
+   "share_red": 0.1525,
+   "share_orange": 0.0333,
+   "share_yellow": 0.0027,
+   "share_green": 0.0,
+   "share_blue": 0.0116,
+   "share_purple": 0.0,
+   "share_white": 0.0856,
+   "share_gray": 0.7088,
+   "share_black": 0.0055
+  },
+  {
+   "id": "France_07",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "What Bolshevism Would Bring to Europe",
+   "mean_sat": 0.416,
+   "mean_val": 0.736,
+   "colorfulness": 0.31,
+   "dom_hue": 0.029,
+   "palette": [
+    "#bc4b33",
+    "#ccba9e",
+    "#a58775",
+    "#efe9d4",
+    "#564c47"
+   ],
+   "palette_share": [
+    0.403,
+    0.322,
+    0.105,
+    0.09,
+    0.08
+   ],
+   "share_red": 0.41,
+   "share_orange": 0.1013,
+   "share_yellow": 0.0032,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.2702,
+   "share_gray": 0.2154,
+   "share_black": 0.0
+  },
+  {
+   "id": "France_08",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "The Marshal Said, the Marshal Did",
+   "mean_sat": 0.192,
+   "mean_val": 0.809,
+   "colorfulness": 0.182,
+   "dom_hue": 0.034,
+   "palette": [
+    "#e6e5d2",
+    "#d4cdb6",
+    "#534a55",
+    "#b19d8e",
+    "#cb5d41"
+   ],
+   "palette_share": [
+    0.498,
+    0.224,
+    0.109,
+    0.096,
+    0.073
+   ],
+   "share_red": 0.0698,
+   "share_orange": 0.0744,
+   "share_yellow": 0.0001,
+   "share_green": 0.0,
+   "share_blue": 0.0443,
+   "share_purple": 0.0,
+   "share_white": 0.6961,
+   "share_gray": 0.0978,
+   "share_black": 0.0175
+  },
+  {
+   "id": "France_09",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "They Murder! Wrapped in the Folds of Our Flag",
+   "mean_sat": 0.261,
+   "mean_val": 0.618,
+   "colorfulness": 0.201,
+   "dom_hue": 0.042,
+   "palette": [
+    "#e0ddd1",
+    "#332527",
+    "#5a5158",
+    "#b2a496",
+    "#b5431d"
+   ],
+   "palette_share": [
+    0.395,
+    0.227,
+    0.169,
+    0.13,
+    0.08
+   ],
+   "share_red": 0.0684,
+   "share_orange": 0.1171,
+   "share_yellow": 0.006,
+   "share_green": 0.0,
+   "share_blue": 0.0686,
+   "share_purple": 0.0,
+   "share_white": 0.3995,
+   "share_gray": 0.2344,
+   "share_black": 0.1061
+  },
+  {
+   "id": "France_10",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "I Work in Germany: Do as I Do!",
+   "mean_sat": 0.383,
+   "mean_val": 0.574,
+   "colorfulness": 0.315,
+   "dom_hue": 0.117,
+   "palette": [
+    "#3d3f47",
+    "#cda850",
+    "#857c63",
+    "#c4ab80",
+    "#bf3334"
+   ],
+   "palette_share": [
+    0.319,
+    0.233,
+    0.198,
+    0.128,
+    0.122
+   ],
+   "share_red": 0.1205,
+   "share_orange": 0.0543,
+   "share_yellow": 0.3457,
+   "share_green": 0.0092,
+   "share_blue": 0.0018,
+   "share_purple": 0.0,
+   "share_white": 0.0,
+   "share_gray": 0.4628,
+   "share_black": 0.0056
+  },
+  {
+   "id": "France_11",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "Red Star and Mass Grave",
+   "mean_sat": 0.171,
+   "mean_val": 0.467,
+   "colorfulness": 0.083,
+   "dom_hue": 0.108,
+   "palette": [
+    "#464440",
+    "#645d50",
+    "#887b66",
+    "#bfac88",
+    "#f0edde"
+   ],
+   "palette_share": [
+    0.321,
+    0.292,
+    0.201,
+    0.109,
+    0.077
+   ],
+   "share_red": 0.0,
+   "share_orange": 0.061,
+   "share_yellow": 0.0658,
+   "share_green": 0.0,
+   "share_blue": 0.0,
+   "share_purple": 0.0,
+   "share_white": 0.0879,
+   "share_gray": 0.7606,
+   "share_black": 0.0247
+  },
+  {
+   "id": "France_12",
+   "country": "Vichy France",
+   "bloc": "Vichy France",
+   "title": "Confidence... His Amputations Continue Methodically",
+   "mean_sat": 0.237,
+   "mean_val": 0.698,
+   "colorfulness": 0.22,
+   "dom_hue": 0.087,
+   "palette": [
+    "#757794",
+    "#e5e6df",
+    "#a9acb3",
+    "#c68a49",
+    "#444762"
+   ],
+   "palette_share": [
+    0.233,
+    0.232,
+    0.228,
+    0.161,
+    0.146
+   ],
+   "share_red": 0.0324,
+   "share_orange": 0.0171,
+   "share_yellow": 0.1285,
+   "share_green": 0.0,
+   "share_blue": 0.1453,
+   "share_purple": 0.0005,
+   "share_white": 0.2639,
+   "share_gray": 0.3901,
+   "share_black": 0.0223
+  },
+  {
+   "id": "France_13",
+   "country": "Free France",
+   "bloc": "Allied",
+   "title": "To All the French (\u00c0 tous les Fran\u00e7ais)",
+   "mean_sat": 0.079,
+   "mean_val": 0.83,
+   "colorfulness": 0.167,
+   "dom_hue": 0.623,
+   "palette": [
+    "#efefed",
+    "#343d56",
+    "#c2babc",
+    "#7a7f89",
+    "#e44e34"
+   ],
+   "palette_share": [
+    0.681,
+    0.099,
+    0.098,
+    0.087,
+    0.034
+   ],
+   "share_red": 0.0423,
+   "share_orange": 0.0,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.04,
+   "share_purple": 0.0,
+   "share_white": 0.7253,
+   "share_gray": 0.1627,
+   "share_black": 0.0296
+  },
+  {
+   "id": "France_14",
+   "country": "Free France",
+   "bloc": "Allied",
+   "title": "Nazi Atrocities: Germany Did This",
+   "mean_sat": 0.356,
+   "mean_val": 0.5,
+   "colorfulness": 0.222,
+   "dom_hue": 0.042,
+   "palette": [
+    "#97876c",
+    "#39322f",
+    "#645849",
+    "#b95939",
+    "#ccb18c"
+   ],
+   "palette_share": [
+    0.262,
+    0.256,
+    0.222,
+    0.182,
+    0.078
+   ],
+   "share_red": 0.0394,
+   "share_orange": 0.2932,
+   "share_yellow": 0.0833,
+   "share_green": 0.0,
+   "share_blue": 0.0234,
+   "share_purple": 0.0009,
+   "share_white": 0.0003,
+   "share_gray": 0.5127,
+   "share_black": 0.0467
+  },
+  {
+   "id": "France_15",
+   "country": "Free France",
+   "bloc": "Allied",
+   "title": "Join the French Air Forces",
+   "mean_sat": 0.159,
+   "mean_val": 0.731,
+   "colorfulness": 0.151,
+   "dom_hue": 0.611,
+   "palette": [
+    "#a6b0c4",
+    "#bbbcba",
+    "#8d94a7",
+    "#744850",
+    "#e1ddc7"
+   ],
+   "palette_share": [
+    0.326,
+    0.27,
+    0.176,
+    0.116,
+    0.111
+   ],
+   "share_red": 0.0532,
+   "share_orange": 0.0004,
+   "share_yellow": 0.0,
+   "share_green": 0.0,
+   "share_blue": 0.0391,
+   "share_purple": 0.0,
+   "share_white": 0.2649,
+   "share_gray": 0.6198,
+   "share_black": 0.0225
+  }
+ ],
+ "country_palettes": {
+  "United States": [
+   {
+    "hex": "#2c2527",
+    "share": 0.31
+   },
+   {
+    "hex": "#ded6bd",
+    "share": 0.196
+   },
+   {
+    "hex": "#ad9f88",
+    "share": 0.158
+   },
+   {
+    "hex": "#71675e",
+    "share": 0.155
+   },
+   {
+    "hex": "#a03c2a",
+    "share": 0.113
+   },
+   {
+    "hex": "#e0c252",
+    "share": 0.069
+   }
+  ],
+  "United Kingdom": [
+   {
+    "hex": "#ece5d6",
+    "share": 0.269
+   },
+   {
+    "hex": "#c7bbaa",
+    "share": 0.196
+   },
+   {
+    "hex": "#29241f",
+    "share": 0.152
+   },
+   {
+    "hex": "#665542",
+    "share": 0.133
+   },
+   {
+    "hex": "#c55038",
+    "share": 0.126
+   },
+   {
+    "hex": "#808e8f",
+    "share": 0.125
+   }
+  ],
+  "Soviet Union": [
+   {
+    "hex": "#eedec8",
+    "share": 0.378
+   },
+   {
+    "hex": "#625852",
+    "share": 0.174
+   },
+   {
+    "hex": "#aca297",
+    "share": 0.162
+   },
+   {
+    "hex": "#221c1c",
+    "share": 0.13
+   },
+   {
+    "hex": "#ba644b",
+    "share": 0.094
+   },
+   {
+    "hex": "#e2b282",
+    "share": 0.061
+   }
+  ],
+  "Germany": [
+   {
+    "hex": "#4a3c38",
+    "share": 0.258
+   },
+   {
+    "hex": "#201a1a",
+    "share": 0.183
+   },
+   {
+    "hex": "#b39c82",
+    "share": 0.168
+   },
+   {
+    "hex": "#726d6b",
+    "share": 0.145
+   },
+   {
+    "hex": "#a34834",
+    "share": 0.13
+   },
+   {
+    "hex": "#dfceb9",
+    "share": 0.117
+   }
+  ],
+  "Italy": [
+   {
+    "hex": "#64564d",
+    "share": 0.262
+   },
+   {
+    "hex": "#9e8d79",
+    "share": 0.195
+   },
+   {
+    "hex": "#312722",
+    "share": 0.193
+   },
+   {
+    "hex": "#cec0a6",
+    "share": 0.179
+   },
+   {
+    "hex": "#eae6db",
+    "share": 0.091
+   },
+   {
+    "hex": "#b65743",
+    "share": 0.079
+   }
+  ],
+  "Japan": [
+   {
+    "hex": "#cabdad",
+    "share": 0.279
+   },
+   {
+    "hex": "#413e3f",
+    "share": 0.22
+   },
+   {
+    "hex": "#94887d",
+    "share": 0.165
+   },
+   {
+    "hex": "#a57138",
+    "share": 0.124
+   },
+   {
+    "hex": "#eae7e2",
+    "share": 0.122
+   },
+   {
+    "hex": "#e1af5b",
+    "share": 0.09
+   }
+  ],
+  "Vichy France": [
+   {
+    "hex": "#433838",
+    "share": 0.193
+   },
+   {
+    "hex": "#b99775",
+    "share": 0.192
+   },
+   {
+    "hex": "#726964",
+    "share": 0.161
+   },
+   {
+    "hex": "#b34832",
+    "share": 0.161
+   },
+   {
+    "hex": "#d5c2aa",
+    "share": 0.149
+   },
+   {
+    "hex": "#e6e1d4",
+    "share": 0.144
+   }
+  ],
+  "Free France": [
+   {
+    "hex": "#adb3bc",
+    "share": 0.32
+   },
+   {
+    "hex": "#ebeae7",
+    "share": 0.232
+   },
+   {
+    "hex": "#857f7b",
+    "share": 0.171
+   },
+   {
+    "hex": "#4d443e",
+    "share": 0.152
+   },
+   {
+    "hex": "#b4593d",
+    "share": 0.079
+   },
+   {
+    "hex": "#d7a087",
+    "share": 0.046
+   }
+  ]
+ }
+}
