@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Methods · WW2 Propaganda Posters</title>
+<meta name="description" content="How I chose the posters, wrote the slides, coded the images and built the corpus.">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<nav class="nav"><div class="in"><a class="brand" href="index.html">WW2 <span>★</span> Propaganda Posters</a><ul><li><a class="item" href="index.html">Home</a></li><li><a class="item" href="themes.html">Themes</a></li><li><a class="item" href="women.html">Women</a></li><li><a class="item" href="dehumanization.html">Dehumanization</a></li><li><a class="item" href="colour.html">Colour</a></li><li><a class="item" href="voyant.html">Voyant</a></li><li><a class="item active" href="methods.html">Methods</a></li></ul></div></nav>
+<header class="hero"><div class="bg" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/This_is_Nazi_Brutality_-_DPLA_-_d1a2ce7769d17419f7ef97ae151856c0.jpg/1280px-This_is_Nazi_Brutality_-_DPLA_-_d1a2ce7769d17419f7ef97ae151856c0.jpg')"></div><div class="in"><div class="kicker">Appendix</div><h1>Methods</h1><p class="lede">How I chose the posters, wrote the slides, coded the images and built the corpus.</p></div></header>
+<main class="wrap">
+<div class="prose narrow">
+<h3 style="margin-top:.5rem">The corpus</h3>
+<p>I collected one hundred posters: fifteen each from the United States, the United Kingdom, the Soviet Union, Germany and Italy, ten from Japan, twelve from Vichy France and three from Free France. I selected them for fame and for the amount of published commentary about them, so the collection shows what the best-known posters do; an average poster of 1943 probably looked quieter than these. Japan and Free France are under-represented because fewer high-resolution, properly sourced images exist. All images come from Wikimedia Commons and the archives credited there.</p>
+<h3>The StoryMap</h3>
+<p>I placed each poster at the city where it was printed or commissioned, with small offsets so that pins in the same city stay visible. For every slide I wrote a description of three to four lines covering the image and its context, then named the emotion the poster works on and the action it asks for. Keeping the format identical across all hundred slides was deliberate: it makes the posters comparable and gives the content coding something to rest on.</p>
+<h3>Content coding</h3>
+<p>I coded each poster once, after reading the poster text and its published commentary. The variables are closed lists so that counts can be compared across producers. I recorded my judgement calls in a note column of the coding sheet; a second coder would disagree with some rows, and those are the rows with notes.</p>
+<dl class="codebook">
+<dt>bloc</dt><dd>Allied (US, UK, USSR, Free France), Axis (Germany, Italy, Japan) or Vichy France, which I kept separate because it was a collaborating government rather than an Axis power.</dd>
+<dt>enemy_form</dt><dd>How the enemy is drawn: absent; symbol or text only (a flag, an armband, a name); realistic human; leader caricature; racial caricature; animal or vermin; monster or death figure.</dd>
+<dt>dehumanization (0–3)</dt><dd>0 enemy absent, ordinary human or symbol only · 1 mocked or caricatured and still human, or dehumanizing language with no figure · 2 racial or bestial traits · 3 animal, vermin, monster, skull, or explicit extermination language.</dd>
+<dt>violence</dt><dd>none, implied, explicit (blood, corpses, killing shown).</dd>
+<dt>atrocity_claim</dt><dd>'accuses' when the poster charges the enemy with a crime against civilians, prisoners, women or sacred things; the accused party is recorded separately.</dd>
+<dt>women_role / women_agency</dt><dd>Principal female figure: worker, victim, mother or home-front civilian, allegory (a nation, a culture, a saint), security risk; and whether she acts or is acted upon.</dd>
+<dt>themes</dt><dd>Open tags, of which I analysed four: vermin (enemy as animal, parasite or beast), listening (spies and careless talk), women at work, and atrocity.</dd>
+<dt>poster_text_en</dt><dd>The words printed on the poster, transcribed and translated into English; this is the Voyant corpus.</dd>
+</dl>
+<h3>Colour</h3>
+<p>The colour measurements are described on the <a href="colour.html">colour page</a> itself, alongside the results.</p>
+<h3>Voyant</h3>
+<p>I built the text corpus as eight documents, one per producer, each containing the title and transcribed text of that producer's posters in English. The Voyant panels load those files directly. Because Voyant stems and stop-lists in English, I translated everything rather than mixing seven languages, and I accept that the translation smooths over differences of register between, say, a TASS rhyme and a Vichy slogan.</p>
+<h3>Caveats</h3>
+<p>The dehumanization scale rewards the obvious. A photograph of real prisoners labelled 'subhuman' scores 3 because of one word, and a rat in a trap scores 3 because of one drawing; the first was part of a genocide and the second was a joke about scrap metal. I use the counts to find things to read closely. The sample is a sample of famous posters, the coding is mine alone, and the colour measurements include the paper and the scanner as well as the printer's ink.</p>
+<h3>Data</h3>
+<p>The coding sheet is in <a href="data/codes.csv">data/codes.csv</a>, the colour measurements in <a href="data/colors.csv">data/colors.csv</a>, and the Voyant corpus in <a href="data/corpus/">data/corpus/</a>.</p>
+</div>
+</main>
+<footer><div class="in">A COML 1650 digital humanities project. One hundred posters, eight producers, 1937–1945. Images are served from Wikimedia Commons and belong to the archives credited on each slide.</div></footer>
+</body></html>
