@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voyant · WW2 Propaganda Posters</title>
+<meta name="description" content="Every slogan and caption, translated and loaded into Voyant Tools, one document per producer.">
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<nav class="nav"><div class="in"><a class="brand" href="index.html">WW2 <span>★</span> Propaganda Posters</a><ul><li><a class="item" href="index.html">Home</a></li><li><a class="item" href="themes.html">Themes</a></li><li><a class="item" href="women.html">Women</a></li><li><a class="item" href="dehumanization.html">Dehumanization</a></li><li><a class="item active" href="voyant.html">Voyant</a></li><li><a class="item" href="data.html">Data &amp; method</a></li></ul></div></nav>
+<header class="hero"><div class="bg" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Keep_Calm_And_Carry_On_-_Original_poster_-_Barter_Books_-_17-Oct-2011.jpg/1280px-Keep_Calm_And_Carry_On_-_Original_poster_-_Barter_Books_-_17-Oct-2011.jpg')"></div><div class="in"><div class="kicker">Analysis 04</div><h1>The posters<br>in their own words</h1><p class="lede">Every slogan and caption, translated and loaded into Voyant Tools, one document per producer.</p></div></header>
+<main class="wrap">
+<div class="prose narrow"><p class="lead">The other three analyses look at pictures. This one looks only at the words printed on the posters. Every slogan and caption was transcribed, translated into English where needed, and gathered into one document per producer. The eight documents are loaded live into <a href="https://voyant-tools.org" target="_blank" rel="noopener">Voyant Tools</a> below, straight from this repository.</p>
+<p>Translation flattens some differences, and the corpus is small: about 920 content words in total, because posters are short. Treat the tools as a way of noticing, not proving.</p></div>
+<div class="findings">
+<article class="card allied"><span class="stamp">Finding</span><h3>The Allied corpus is about the enemy</h3><div class="big" style="font-size:1.6rem;line-height:1.25">war · jap · hitler · enemy · death</div><p>The most frequent Allied words name the other side. 'Jap' and 'Hitler' outnumber every Allied self-reference. The Allied poster talks about who it is fighting.</p></article>
+<article class="card axis"><span class="stamp">Finding</span><h3>The Axis corpus is about victory and Asia</h3><div class="big" style="font-size:1.6rem;line-height:1.25">victory · enemy · war · asia · bolshevism</div><p>The Axis vocabulary is thinner and more abstract: victory, Europe, Asia, freedom, the Reich. The enemy is named less by nation than by idea, 'Bolshevism' and 'the Jew'. Where the Allies point at a person, the Axis points at a threat.</p></article>
+<article class="card vichy"><span class="stamp">Finding</span><h3>Vichy counts attacks and nationalities</h3><div class="big" style="font-size:1.6rem;line-height:1.25">attacks · jew · polish · bolshevism · marshal</div><p>One poster dominates the Vichy word list: the Red Poster, which lists Resistance fighters by nationality, religion and number of attacks. Even in a corpus of twelve posters, the regime's two obsessions, foreign Jews and the Marshal, sit at the top.</p></article>
+<article class="card red"><span class="stamp">Try it</span><h3>Trace a word across the eight producers</h3><p>In the Trends tool below, type <em>enemy</em>, <em>death</em>, <em>work</em> or <em>victory</em> and watch which producers use it. 'Death' is Soviet; 'work' is German, Soviet and Vichy; 'victory' is everyone's.</p></article>
+</div>
+<div class="section-title"><span class="num">Live</span><h2>Voyant Tools on the poster corpus</h2></div>
+<p class="note">These panels load the eight text files from this site into Voyant. They need an internet connection and a moment to appear. If a panel stays blank, use the button to open the full workbench, or paste the corpus (further down) into voyant-tools.org yourself.</p>
+<div class="voyant-frame"><h3>Cirrus: the whole corpus as a word cloud</h3><iframe data-tool="Cirrus" data-extra="&stopList=auto&limit=80" title="Voyant Cirrus"></iframe></div>
+<div class="voyant-frame"><h3>Trends: relative frequency of chosen words across the eight producers</h3><iframe data-tool="Trends" data-extra="&query=enemy&query=death&query=work&query=victory&query=jap&query=hitler&query=bolshevism&mode=document" title="Voyant Trends"></iframe></div>
+<div class="voyant-frame"><h3>Summary: documents, vocabulary density and distinctive words</h3><iframe data-tool="Summary" data-extra="" title="Voyant Summary"></iframe></div>
+<p><a class="btn" id="voyant-full" href="https://voyant-tools.org" target="_blank" rel="noopener">Open the full Voyant workbench with this corpus →</a></p>
+<script>
+(function(){
+  var base = location.origin + location.pathname.replace(/[^/]*$/, '') + 'data/corpus/';
+  var files = ["01_United_States.txt", "02_United_Kingdom.txt", "03_Soviet_Union.txt", "04_Free_France.txt", "05_Germany.txt", "06_Italy.txt", "07_Japan.txt", "08_Vichy_France.txt"];
+  var inputs = files.map(function(f){ return 'input=' + encodeURIComponent(base + f); }).join('&');
+  document.querySelectorAll('iframe[data-tool]').forEach(function(fr){
+    fr.src = 'https://voyant-tools.org/tool/' + fr.dataset.tool + '/?' + inputs + fr.dataset.extra;
+  });
+  document.getElementById('voyant-full').href = 'https://voyant-tools.org/?' + inputs;
+})();
+</script>
+<div class="section-title"><span class="num">Static</span><h2>The same counts, computed offline</h2></div>
+<div class="prose narrow"><p>So that the page still says something when Voyant is slow, the build script counts the words itself. Function words (the, of, you, we and so on) are removed; everything else is kept, including the slurs, because they are part of the evidence.</p></div>
+<div class="chart"><h3>Most frequent words, all eight producers</h3><p class="sub">English translations of the poster texts, common function words removed</p><svg viewBox="0 0 760 498" role="img"><text class="lab" x="140" y="13.0" text-anchor="end">war</text><path class="bar" d="M150,0 h536.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-536.0 z" fill="#a8322c"><title>&#x27;war&#x27;: 11 times in 920 words</title></path><text class="val" x="698.0" y="13.0">11</text><text class="lab" x="140" y="39.0" text-anchor="end">enemy</text><path class="bar" d="M150,26 h388.72727272727275 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-388.72727272727275 z" fill="#a8322c"><title>&#x27;enemy&#x27;: 8 times in 920 words</title></path><text class="val" x="550.7" y="39.0">8</text><text class="lab" x="140" y="65.0" text-anchor="end">jap</text><path class="bar" d="M150,52 h388.72727272727275 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-388.72727272727275 z" fill="#a8322c"><title>&#x27;jap&#x27;: 8 times in 920 words</title></path><text class="val" x="550.7" y="65.0">8</text><text class="lab" x="140" y="91.0" text-anchor="end">jew</text><path class="bar" d="M150,78 h388.72727272727275 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-388.72727272727275 z" fill="#a8322c"><title>&#x27;jew&#x27;: 8 times in 920 words</title></path><text class="val" x="550.7" y="91.0">8</text><text class="lab" x="140" y="117.0" text-anchor="end">attacks</text><path class="bar" d="M150,104 h388.72727272727275 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-388.72727272727275 z" fill="#a8322c"><title>&#x27;attacks&#x27;: 8 times in 920 words</title></path><text class="val" x="550.7" y="117.0">8</text><text class="lab" x="140" y="143.0" text-anchor="end">hitler</text><path class="bar" d="M150,130 h339.6363636363636 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-339.6363636363636 z" fill="#a8322c"><title>&#x27;hitler&#x27;: 7 times in 920 words</title></path><text class="val" x="501.6" y="143.0">7</text><text class="lab" x="140" y="169.0" text-anchor="end">france</text><path class="bar" d="M150,156 h339.6363636363636 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-339.6363636363636 z" fill="#a8322c"><title>&#x27;france&#x27;: 7 times in 920 words</title></path><text class="val" x="501.6" y="169.0">7</text><text class="lab" x="140" y="195.0" text-anchor="end">keep</text><path class="bar" d="M150,182 h290.54545454545456 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-290.54545454545456 z" fill="#a8322c"><title>&#x27;keep&#x27;: 6 times in 920 words</title></path><text class="val" x="452.5" y="195.0">6</text><text class="lab" x="140" y="221.0" text-anchor="end">victory</text><path class="bar" d="M150,208 h290.54545454545456 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-290.54545454545456 z" fill="#a8322c"><title>&#x27;victory&#x27;: 6 times in 920 words</title></path><text class="val" x="452.5" y="221.0">6</text><text class="lab" x="140" y="247.0" text-anchor="end">bolshevism</text><path class="bar" d="M150,234 h290.54545454545456 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-290.54545454545456 z" fill="#a8322c"><title>&#x27;bolshevism&#x27;: 6 times in 920 words</title></path><text class="val" x="452.5" y="247.0">6</text><text class="lab" x="140" y="273.0" text-anchor="end">death</text><path class="bar" d="M150,260 h241.45454545454547 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-241.45454545454547 z" fill="#a8322c"><title>&#x27;death&#x27;: 5 times in 920 words</title></path><text class="val" x="403.5" y="273.0">5</text><text class="lab" x="140" y="299.0" text-anchor="end">air</text><path class="bar" d="M150,286 h241.45454545454547 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-241.45454545454547 z" fill="#a8322c"><title>&#x27;air&#x27;: 5 times in 920 words</title></path><text class="val" x="403.5" y="299.0">5</text><text class="lab" x="140" y="325.0" text-anchor="end">these</text><path class="bar" d="M150,312 h192.36363636363637 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-192.36363636363637 z" fill="#a8322c"><title>&#x27;these&#x27;: 4 times in 920 words</title></path><text class="val" x="354.4" y="325.0">4</text><text class="lab" x="140" y="351.0" text-anchor="end">ten</text><path class="bar" d="M150,338 h192.36363636363637 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-192.36363636363637 z" fill="#a8322c"><title>&#x27;ten&#x27;: 4 times in 920 words</title></path><text class="val" x="354.4" y="351.0">4</text><text class="lab" x="140" y="377.0" text-anchor="end">million</text><path class="bar" d="M150,364 h192.36363636363637 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-192.36363636363637 z" fill="#a8322c"><title>&#x27;million&#x27;: 4 times in 920 words</title></path><text class="val" x="354.4" y="377.0">4</text><text class="lab" x="140" y="403.0" text-anchor="end">talk</text><path class="bar" d="M150,390 h192.36363636363637 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-192.36363636363637 z" fill="#a8322c"><title>&#x27;talk&#x27;: 4 times in 920 words</title></path><text class="val" x="354.4" y="403.0">4</text><text class="lab" x="140" y="429.0" text-anchor="end">know</text><path class="bar" d="M150,416 h192.36363636363637 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-192.36363636363637 z" fill="#a8322c"><title>&#x27;know&#x27;: 4 times in 920 words</title></path><text class="val" x="354.4" y="429.0">4</text><text class="lab" x="140" y="455.0" text-anchor="end">germany</text><path class="bar" d="M150,442 h192.36363636363637 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-192.36363636363637 z" fill="#a8322c"><title>&#x27;germany&#x27;: 4 times in 920 words</title></path><text class="val" x="354.4" y="455.0">4</text></svg></div>
+<div class="two"><div class="chart"><h3>Allied posters</h3><p class="sub">589 content words</p><svg viewBox="0 0 520 342" role="img"><text class="lab" x="100" y="13.0" text-anchor="end">war</text><path class="bar" d="M110,0 h336.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-336.0 z" fill="#2457a6"><title>&#x27;war&#x27;: 8 times in 589 words</title></path><text class="val" x="458.0" y="13.0">8</text><text class="lab" x="100" y="39.0" text-anchor="end">jap</text><path class="bar" d="M110,26 h336.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-336.0 z" fill="#2457a6"><title>&#x27;jap&#x27;: 8 times in 589 words</title></path><text class="val" x="458.0" y="39.0">8</text><text class="lab" x="100" y="65.0" text-anchor="end">hitler</text><path class="bar" d="M110,52 h293.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-293.5 z" fill="#2457a6"><title>&#x27;hitler&#x27;: 7 times in 589 words</title></path><text class="val" x="415.5" y="65.0">7</text><text class="lab" x="100" y="91.0" text-anchor="end">enemy</text><path class="bar" d="M110,78 h208.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-208.5 z" fill="#2457a6"><title>&#x27;enemy&#x27;: 5 times in 589 words</title></path><text class="val" x="330.5" y="91.0">5</text><text class="lab" x="100" y="117.0" text-anchor="end">keep</text><path class="bar" d="M110,104 h208.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-208.5 z" fill="#2457a6"><title>&#x27;keep&#x27;: 5 times in 589 words</title></path><text class="val" x="330.5" y="117.0">5</text><text class="lab" x="100" y="143.0" text-anchor="end">death</text><path class="bar" d="M110,130 h208.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-208.5 z" fill="#2457a6"><title>&#x27;death&#x27;: 5 times in 589 words</title></path><text class="val" x="330.5" y="143.0">5</text><text class="lab" x="100" y="169.0" text-anchor="end">these</text><path class="bar" d="M110,156 h166.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-166.0 z" fill="#2457a6"><title>&#x27;these&#x27;: 4 times in 589 words</title></path><text class="val" x="288.0" y="169.0">4</text><text class="lab" x="100" y="195.0" text-anchor="end">ten</text><path class="bar" d="M110,182 h166.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-166.0 z" fill="#2457a6"><title>&#x27;ten&#x27;: 4 times in 589 words</title></path><text class="val" x="288.0" y="195.0">4</text><text class="lab" x="100" y="221.0" text-anchor="end">million</text><path class="bar" d="M110,208 h166.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-166.0 z" fill="#2457a6"><title>&#x27;million&#x27;: 4 times in 589 words</title></path><text class="val" x="288.0" y="221.0">4</text><text class="lab" x="100" y="247.0" text-anchor="end">talk</text><path class="bar" d="M110,234 h166.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-166.0 z" fill="#2457a6"><title>&#x27;talk&#x27;: 4 times in 589 words</title></path><text class="val" x="288.0" y="247.0">4</text><text class="lab" x="100" y="273.0" text-anchor="end">france</text><path class="bar" d="M110,260 h166.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-166.0 z" fill="#2457a6"><title>&#x27;france&#x27;: 4 times in 589 words</title></path><text class="val" x="288.0" y="273.0">4</text><text class="lab" x="100" y="299.0" text-anchor="end">lost</text><path class="bar" d="M110,286 h166.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-166.0 z" fill="#2457a6"><title>&#x27;lost&#x27;: 4 times in 589 words</title></path><text class="val" x="288.0" y="299.0">4</text></svg></div><div class="chart"><h3>Axis posters</h3><p class="sub">191 content words</p><svg viewBox="0 0 520 342" role="img"><text class="lab" x="100" y="13.0" text-anchor="end">victory</text><path class="bar" d="M110,0 h336.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-336.0 z" fill="#cf5a16"><title>&#x27;victory&#x27;: 3 times in 191 words</title></path><text class="val" x="458.0" y="13.0">3</text><text class="lab" x="100" y="39.0" text-anchor="end">enemy</text><path class="bar" d="M110,26 h336.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-336.0 z" fill="#cf5a16"><title>&#x27;enemy&#x27;: 3 times in 191 words</title></path><text class="val" x="458.0" y="39.0">3</text><text class="lab" x="100" y="65.0" text-anchor="end">war</text><path class="bar" d="M110,52 h336.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-336.0 z" fill="#cf5a16"><title>&#x27;war&#x27;: 3 times in 191 words</title></path><text class="val" x="458.0" y="65.0">3</text><text class="lab" x="100" y="91.0" text-anchor="end">asia</text><path class="bar" d="M110,78 h336.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-336.0 z" fill="#cf5a16"><title>&#x27;asia&#x27;: 3 times in 191 words</title></path><text class="val" x="458.0" y="91.0">3</text><text class="lab" x="100" y="117.0" text-anchor="end">bolshevism</text><path class="bar" d="M110,104 h222.66666666666666 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-222.66666666666666 z" fill="#cf5a16"><title>&#x27;bolshevism&#x27;: 2 times in 191 words</title></path><text class="val" x="344.7" y="117.0">2</text><text class="lab" x="100" y="143.0" text-anchor="end">fight</text><path class="bar" d="M110,130 h222.66666666666666 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-222.66666666666666 z" fill="#cf5a16"><title>&#x27;fight&#x27;: 2 times in 191 words</title></path><text class="val" x="344.7" y="143.0">2</text><text class="lab" x="100" y="169.0" text-anchor="end">soldier</text><path class="bar" d="M110,156 h222.66666666666666 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-222.66666666666666 z" fill="#cf5a16"><title>&#x27;soldier&#x27;: 2 times in 191 words</title></path><text class="val" x="344.7" y="169.0">2</text><text class="lab" x="100" y="195.0" text-anchor="end">air</text><path class="bar" d="M110,182 h222.66666666666666 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-222.66666666666666 z" fill="#cf5a16"><title>&#x27;air&#x27;: 2 times in 191 words</title></path><text class="val" x="344.7" y="195.0">2</text><text class="lab" x="100" y="221.0" text-anchor="end">defence</text><path class="bar" d="M110,208 h222.66666666666666 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-222.66666666666666 z" fill="#cf5a16"><title>&#x27;defence&#x27;: 2 times in 191 words</title></path><text class="val" x="344.7" y="221.0">2</text><text class="lab" x="100" y="247.0" text-anchor="end">strike</text><path class="bar" d="M110,234 h222.66666666666666 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-222.66666666666666 z" fill="#cf5a16"><title>&#x27;strike&#x27;: 2 times in 191 words</title></path><text class="val" x="344.7" y="247.0">2</text><text class="lab" x="100" y="273.0" text-anchor="end">listening</text><path class="bar" d="M110,260 h222.66666666666666 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-222.66666666666666 z" fill="#cf5a16"><title>&#x27;listening&#x27;: 2 times in 191 words</title></path><text class="val" x="344.7" y="273.0">2</text><text class="lab" x="100" y="299.0" text-anchor="end">manga</text><path class="bar" d="M110,286 h222.66666666666666 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-222.66666666666666 z" fill="#cf5a16"><title>&#x27;manga&#x27;: 2 times in 191 words</title></path><text class="val" x="344.7" y="299.0">2</text></svg></div></div>
+<div class="two"><div class="chart"><h3>Vichy posters</h3><p class="sub">140 content words</p><svg viewBox="0 0 520 342" role="img"><text class="lab" x="100" y="13.0" text-anchor="end">attacks</text><path class="bar" d="M110,0 h336.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-336.0 z" fill="#6f6a62"><title>&#x27;attacks&#x27;: 8 times in 140 words</title></path><text class="val" x="458.0" y="13.0">8</text><text class="lab" x="100" y="39.0" text-anchor="end">jew</text><path class="bar" d="M110,26 h293.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-293.5 z" fill="#6f6a62"><title>&#x27;jew&#x27;: 7 times in 140 words</title></path><text class="val" x="415.5" y="39.0">7</text><text class="lab" x="100" y="65.0" text-anchor="end">polish</text><path class="bar" d="M110,52 h166.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-166.0 z" fill="#6f6a62"><title>&#x27;polish&#x27;: 4 times in 140 words</title></path><text class="val" x="288.0" y="65.0">4</text><text class="lab" x="100" y="91.0" text-anchor="end">bolshevism</text><path class="bar" d="M110,78 h166.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-166.0 z" fill="#6f6a62"><title>&#x27;bolshevism&#x27;: 4 times in 140 words</title></path><text class="val" x="288.0" y="91.0">4</text><text class="lab" x="100" y="117.0" text-anchor="end">hungarian</text><path class="bar" d="M110,104 h123.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-123.5 z" fill="#6f6a62"><title>&#x27;hungarian&#x27;: 3 times in 140 words</title></path><text class="val" x="245.5" y="117.0">3</text><text class="lab" x="100" y="143.0" text-anchor="end">europe</text><path class="bar" d="M110,130 h123.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-123.5 z" fill="#6f6a62"><title>&#x27;europe&#x27;: 3 times in 140 words</title></path><text class="val" x="245.5" y="143.0">3</text><text class="lab" x="100" y="169.0" text-anchor="end">france</text><path class="bar" d="M110,156 h123.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-123.5 z" fill="#6f6a62"><title>&#x27;france&#x27;: 3 times in 140 words</title></path><text class="val" x="245.5" y="169.0">3</text><text class="lab" x="100" y="195.0" text-anchor="end">marshal</text><path class="bar" d="M110,182 h123.5 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-123.5 z" fill="#6f6a62"><title>&#x27;marshal&#x27;: 3 times in 140 words</title></path><text class="val" x="245.5" y="195.0">3</text><text class="lab" x="100" y="221.0" text-anchor="end">crime</text><path class="bar" d="M110,208 h81.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-81.0 z" fill="#6f6a62"><title>&#x27;crime&#x27;: 2 times in 140 words</title></path><text class="val" x="203.0" y="221.0">2</text><text class="lab" x="100" y="247.0" text-anchor="end">derailments</text><path class="bar" d="M110,234 h81.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-81.0 z" fill="#6f6a62"><title>&#x27;derailments&#x27;: 2 times in 140 words</title></path><text class="val" x="203.0" y="247.0">2</text><text class="lab" x="100" y="273.0" text-anchor="end">chief</text><path class="bar" d="M110,260 h81.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-81.0 z" fill="#6f6a62"><title>&#x27;chief&#x27;: 2 times in 140 words</title></path><text class="val" x="203.0" y="273.0">2</text><text class="lab" x="100" y="299.0" text-anchor="end">red</text><path class="bar" d="M110,286 h81.0 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-81.0 z" fill="#6f6a62"><title>&#x27;red&#x27;: 2 times in 140 words</title></path><text class="val" x="203.0" y="299.0">2</text></svg></div><div class="chart"><h3>Where the words come from</h3><p class="sub">Documents in the corpus</p><table class="grid"><tr><td><span class="tag allied">Allied</span> United States</td><td>15 posters</td><td>209 content words</td></tr><tr><td><span class="tag allied">Allied</span> United Kingdom</td><td>15 posters</td><td>124 content words</td></tr><tr><td><span class="tag allied">Allied</span> Soviet Union</td><td>15 posters</td><td>185 content words</td></tr><tr><td><span class="tag allied">Allied</span> Free France</td><td>3 posters</td><td>71 content words</td></tr><tr><td><span class="tag axis">Axis</span> Germany</td><td>15 posters</td><td>56 content words</td></tr><tr><td><span class="tag axis">Axis</span> Italy</td><td>15 posters</td><td>51 content words</td></tr><tr><td><span class="tag axis">Axis</span> Japan</td><td>10 posters</td><td>84 content words</td></tr><tr><td><span class="tag vichy">Vichy France</span> Vichy France</td><td>12 posters</td><td>140 content words</td></tr></table></div></div>
+<div class="section-title"><span class="num">Corpus</span><h2>Paste it into Voyant yourself</h2></div>
+<p>The corpus files are in <code>data/corpus/</code> in the repository (01_United_States.txt, 02_United_Kingdom.txt, 03_Soviet_Union.txt, 04_Free_France.txt, 05_Germany.txt, 06_Italy.txt, 07_Japan.txt, 08_Vichy_France.txt). Upload them together to make one corpus of eight documents, or copy the single-file version below into the Voyant text box.</p>
+<details><summary>Show the full corpus as one text (click to expand)</summary><pre class="corpus">[United States] We Can Do It!.
+We can do it! War Production Co-ordinating Committee.
+
+[United States] This Is the Enemy.
+This is the enemy.
+
+[United States] Tokio Kid Say.
+Tokio Kid say: Oh so joyful for mishap. One more less now fighting Jap. Thank you!
+
+[United States] When You Ride Alone You Ride with Hitler.
+When you ride alone you ride with Hitler! Join a car-sharing club today!
+
+[United States] Avenge December 7.
+Avenge December 7.
+
+[United States] Remember December 7th!.
+We here highly resolve that these dead shall not have died in vain. Remember December 7th!
+
+[United States] Keep This Horror from Your Home.
+Keep this horror from your home. Invest ten percent in war bonds. Back up our battleskies!
+
+[United States] Jap Trap.
+Jap trap. Material conservation.
+
+[United States] Stay on the Job Until Every Murdering Jap Is Wiped Out.
+What are you going to do about it? 5200 Yank prisoners killed by Jap torture in Philippines. Cruel March of Death described. Stay on the job until every murdering Jap is wiped out!
+
+[United States] This Is Nazi Brutality.
+This is Nazi brutality. Radio Berlin. It is officially announced: all men of Lidice, Czechoslovakia, have been shot. The women deported to a concentration camp. The children sent to appropriate centers. The name of the village was immediately abolished.
+
+[United States] Your Enemy the Jap.
+Your enemy the Jap. Despite our air victories, the Japs are producing planes faster than we can destroy them. The quality of their planes is improving. Japan still has a powerful fleet: ten to thirteen big battleships, ten or more large aircraft carriers, many small carriers, hundreds of other warships. The Jap is a fanatical fighter. His motto is win or die. There are four million of him under arms, with two million more ready if needed. We have not yet met the main body of this huge tough army. Five million Jap workers are totally mobilized for war. Men, women and children work from twelve to sixteen hours a day, seven days a week. In addition to these, Japan controls four hundred million enslaved people. Official Navy poster.
+
+[United States] Ten Years Ago the Nazis Burned These Books.
+Ten years ago the Nazis burned these books, but free Americans can still read them.
+
+[United States] Deliver Us from Evil.
+Deliver us from evil. Buy war bonds.
+
+[United States] Don&#x27;t Be a Hitler (as a Pig): Keep the Plant Clean.
+Don&#x27;t be a Hitler. Keep the plant clean!
+
+[United States] The Jap Way: Cold-Blooded Murder.
+The Jap way: cold-blooded murder. Japs execute group of Tokyo air raiders. We&#x27;ll make them pay if you keep up production.
+
+[United Kingdom] Keep Calm and Carry On.
+Keep calm and carry on.
+
+[United Kingdom] Careless Talk Costs Lives (Sh-sh-sh).
+Sh sh sh. Careless talk costs lives.
+
+[United Kingdom] Keep Mum, She&#x27;s Not So Dumb.
+Keep mum, she&#x27;s not so dumb. Careless talk costs lives.
+
+[United Kingdom] Your Talk May Kill Your Comrades.
+Your talk may kill your comrades.
+
+[United Kingdom] You Never Know Who&#x27;s on the Wires.
+You never know who&#x27;s on the wires. Be careful what you say.
+
+[United Kingdom] Mr. Hitler Wants to Know.
+Careless talk costs lives. Mr. Hitler wants to know. He wants to know the unit&#x27;s name, where it&#x27;s going, whence it came. Ships, guns and shells all make him curious, but silence makes him simply Fuehrious.
+
+[United Kingdom] Furtive Fritz Is Always Listening.
+Furtive Fritz is always listening. Be careful what you say.
+
+[United Kingdom] Dig for Victory.
+Dig for victory.
+
+[United Kingdom] Let Us Go Forward Together.
+Let us go forward together.
+
+[United Kingdom] Never Was So Much Owed by So Many to So Few.
+Never was so much owed by so many to so few. The Prime Minister.
+
+[United Kingdom] Together We Shall Strangle Hitlerism.
+Together we shall strangle Hitlerism.
+
+[United Kingdom] Greetings to the Heroic Soviet Warriors (Swastika Dragon Slain).
+Greetings to the heroic warriors of the Soviet Union from the British allies fighting alongside them. We are always with you in success and failure. Together we will finish off and destroy our enemy.
+
+[United Kingdom] Hands Strangling the Predatory Bird.
+Hands strangling the predatory bird.
+
+[United Kingdom] Smash Japanese Aggression!.
+Smash Japanese aggression. An Indian lieutenant of the Baluch Regiment led a spirited bayonet charge to capture ammunition from a Japanese dump in the Mayu area. He was awarded the Distinguished Service Order.
+
+[United Kingdom] Better Pot-Luck with Churchill Today than Humble Pie under Hitler Tomorrow.
+Better pot luck with Churchill today than humble pie under Hitler tomorrow. Don&#x27;t waste food.
+
+[Soviet Union] Why Does a Pig Need Culture and Science?.
+Why does a pig need culture and science? We need culture only up to the level of the skull, said Hitler. We need science only to serve the war. Universities, schools, courses, trampled under a jackboot.
+
+[Soviet Union] The Beast Is Wounded: Finish Off the Fascist Beast!.
+The beast is wounded. Finish off the fascist beast.
+
+[Soviet Union] Kill the Fascist Beast!.
+Kill the fascist monster.
+
+[Soviet Union] Napoleon Was Cold in Russia, Hitler Will Be Hot.
+Napoleon was cold in Russia, and Hitler will be hot.
+
+[Soviet Union] Blood for Blood! Death for Death!.
+Blood for blood. Death for death.
+
+[Soviet Union] Warrior, Avenge! (TASS Window No. 714).
+Warrior, avenge.
+
+[Soviet Union] Death to the Invaders! (TASS Window No. 425).
+Death to the invaders. Russian warrior, clear our country. Destroy our enemies.
+
+[Soviet Union] German Circus: Hitler and Company (TASS Window No. 468).
+Passing through from Germany: the circus Hitler and Company. The juggler Himmler. The horseman Mussolini. The magician Goebbels. The jockey. The dog Antonescu. The trained bear. The clown. The sabre swallower.
+
+[Soviet Union] Tender Papa.
+Tender papa. A little dead child lay out in the cold, slaughtered by German brutes who had captured and tortured and murdered him because they wanted his boots. Little felt boots to send back home, trophies of a raid. But the thieves were stopped in their bloody tracks by a Soviet hand grenade.
+
+[Soviet Union] Robots of Destruction (The Transformation of the Fritzes, TASS Window No. 640).
+Robots of destruction marching to the east, driven by their master to a ghoulish feast. Their goose step formation becomes a fusted sign, their destination marked by crosses in a line.
+
+[Soviet Union] A Chatterbox Is a Find for a Spy (TASS Window No. 13).
+A chatterbox is a find for a spy. Here are types of various fashions. A tongue of unusual length can blurt out a military secret. Two ears: a fly flies in and an elephant comes out. Glasses rosier than roses take spy wolves for little goats. Catch the enemy&#x27;s helpers. Be on guard.
+
+[Soviet Union] Fascism Is the Enemy of Humanity: Death to Fascism!.
+Fascism is the enemy of humanity. Death to fascism.
+
+[Soviet Union] Everything for the Front! Everything for Victory!.
+Give us more tanks, anti-tank rifles and guns, planes, cannon, mortars, shells, machine guns, rifles. Everything for the front. Everything for victory.
+
+[Soviet Union] Nowhere for the Monster to Hide.
+Nowhere for the monster to hide. He will get his due measure. All living things hate him. He will see no mercy for himself.
+
+[Soviet Union] Hitler&#x27;s Criminals Won&#x27;t Escape Punishment! (TASS Window No. 857).
+Hitler&#x27;s criminals will not escape retribution.
+
+[Germany] Victory or Bolshevism (Sieg oder Bolschewismus).
+Victory or Bolshevism.
+
+[Germany] Behind the Enemy Powers: the Jew.
+Behind the enemy powers: the Jew.
+
+[Germany] As We Fight, You Work for Victory!.
+As we fight, you work for victory.
+
+[Germany] Germany&#x27;s Victory, Europe&#x27;s Freedom.
+Germany&#x27;s victory, Europe&#x27;s freedom.
+
+[Germany] One People, One Reich, One Führer.
+One people, one Reich, one leader.
+
+[Germany] The Subhuman (Der Untermensch).
+The subhuman.
+
+[Germany] Careful in Conversation! Fighting Is Deed, Talking Is Treason.
+Careful in conversation. Fighting is deed. Talking is treason.
+
+[Germany] Caution! Duty of Silence!.
+Caution. Duty of silence.
+
+[Germany] The Front Soldier Watches Your Sacrifice (Winter Relief).
+The front soldier looks to your sacrifice. War Winter Relief.
+
+[Germany] Air Defence! (Luftschutz).
+Air defence.
+
+[Germany] Abandoned Populations, Trust the German Soldier.
+Abandoned populations, trust the German soldier.
+
+[Germany] Fight Bolshevism in the Waffen-SS (Dutch).
+Fight along against Bolshevism in the Waffen SS.
+
+[Germany] Jews, Lice, Typhus.
+Jews. Lice. Typhus.
+
+[Germany] Scourge of Humanity (Bicz ludzkości).
+Scourge of humanity.
+
+[Germany] Anglo-American New Year&#x27;s Gift to the Greeks.
+The Anglo Americans&#x27; New Year&#x27;s gift to the Greeks.
+
+[Italy] The Jewish Bolshevik Defends America.
+The Jewish Bolshevik defends America.
+
+[Italy] The &#x27;Liberators&#x27; Loot a Church.
+The liberators loot a church.
+
+[Italy] Defend Her! She Could Be Your Mother, Your Wife, Your Sister, Your Daughter.
+Defend her. She could be your mother, your wife, your sister, your daughter.
+
+[Italy] On Them Falls the Blame!.
+On them falls the blame.
+
+[Italy] They Shall Not Prevail.
+They shall not prevail.
+
+[Italy] London.
+London.
+
+[Italy] I Accuse (Acuso).
+I accuse.
+
+[Italy] For Every Traitor, for Every Saboteur.
+For every traitor, for every saboteur.
+
+[Italy] Hold On! The Hour of Atonement for the Anti-Europe Is About to Strike.
+Hold on. The hour of atonement for the anti Europe is about to strike.
+
+[Italy] Do Not Betray My Son.
+Do not betray my son.
+
+[Italy] Be Quiet! The Enemy Is Listening (Tacete!).
+Be quiet. The enemy is listening.
+
+[Italy] Germany Really Is Your Friend.
+Germany really is your friend.
+
+[Italy] Tripartite Pact.
+Tripartite Pact.
+
+[Italy] The Inhuman Crimes of the &#x27;Gangster Pilots&#x27;.
+The inhuman crimes of the gangster pilots strike the United States forever from civilised society.
+
+[Italy] The Tenth Calls You! (Decima MAS).
+The Tenth calls you. Republican Navy.
+
+[Japan] Oppose Communism, Overthrow Chiang, Save the Nation.
+Oppose communism. Overthrow Chiang. Save the nation.
+
+[Japan] Household Air Defence Preparations.
+Each household&#x27;s constant preparation for air defence. Keep water, sand and buckets ready. Know your role.
+
+[Japan] Luxury Is the Enemy!.
+Luxury is the enemy.
+
+[Japan] Roosevelt as a Demon (Manga cover, August 1943).
+Manga, August issue. Roosevelt listening in.
+
+[Japan] Learn! Use! The Japanese Language!.
+Learn. Use. The Japanese language.
+
+[Japan] From Planting to Harvest.
+From planting to harvest, tend the maize as well as you can so the yield is as large as possible.
+
+[Japan] Protect Military Secrets.
+Counter espionage. Protect military secrets.
+
+[Japan] Ogre Removing the Roosevelt Mask (Manga, October 1944).
+Manga, October issue. The ogre removes the Roosevelt mask. Demonic Americans and British.
+
+[Japan] Let&#x27;s Win the Greater East Asia War!.
+Let&#x27;s win through the Greater East Asia War. Put all of daily life on a decisive battle footing. Devote all materials to war needs. Thorough saving and rational use.
+
+[Japan] Three Girls Revitalising Asia.
+Three girls revitalising Asia. A cup of green tea, the strength of a revived Asia.
+
+[Vichy France] The Red Poster (L&#x27;Affiche rouge).
+Liberators? Liberation by the army of crime. Grzywacz, Polish Jew, two attacks. Elek, Hungarian Jew, eight derailments. Wasjbrot, Polish Jew, bomber and gunman. Witchitz, Hungarian Jew, fifteen attacks. Fingerweig, Polish Jew, three attacks, five derailments. Boczov, Hungarian Jew, chief of derailers, twenty attacks. Fontanot, Italian communist, twelve attacks. Alfonso, Spanish Red, seven attacks. Rayman, Polish Jew, thirteen attacks. Manouchian, Armenian, chief of the gang, fifty six attacks, one hundred fifty dead, six hundred wounded.
+
+[Vichy France] National Revolution (Pétain portrait).
+National Revolution.
+
+[Vichy France] Murderers Always Return to the Scene of Their Crime.
+Murderers always return to the scene of their crime.
+
+[Vichy France] Thanks to the English... Our Way of the Cross.
+Thanks to the English, our way of the cross, 1939 to 1940.
+
+[Vichy France] They Give Their Blood, Give Your Labour.
+They give their blood. Give your labour to save Europe from Bolshevism.
+
+[Vichy France] Heed the Marshal&#x27;s Call: Join the LVF.
+Heed the Marshal&#x27;s call. Bolshevism must be beaten. It is as indispensable for Europe as for France. Thousands of Frenchmen, those of the Legion, have taken the Marshal&#x27;s words as their watchword. To follow their example is not to doubt the immortal destiny of France. Join the Legion of French Volunteers against Bolshevism.
+
+[Vichy France] What Bolshevism Would Bring to Europe.
+This is what Bolshevism would bring to Europe.
+
+[Vichy France] The Marshal Said, the Marshal Did.
+The Marshal said. The Marshal did. The Marshal keeps his promises.
+
+[Vichy France] They Murder! Wrapped in the Folds of Our Flag.
+They murder, wrapped in the folds of our flag.
+
+[Vichy France] I Work in Germany: Do as I Do!.
+I work in Germany for the relief, for my family, for France. Do as I do.
+
+[Vichy France] Red Star and Mass Grave.
+Red star and mass grave.
+
+[Vichy France] Confidence... His Amputations Continue Methodically.
+Confidence. His amputations continue methodically.
+
+[Free France] To All the French (À tous les Français).
+To all the French. France has lost a battle. But France has not lost the war. Chance rulers may have capitulated, yielding to panic, forgetting honour, delivering the country into servitude. Yet nothing is lost. Nothing is lost, because this war is a world war. In the free universe, immense forces have not yet been engaged. One day these forces will crush the enemy. France must be present at the victory that day. Then she will recover her liberty and her greatness. That is my aim, my only aim. That is why I call on all the French, wherever they are, to unite with me in action, in sacrifice and in hope. Our country is in mortal danger. Let us all fight to save her. Long live France.
+
+[Free France] Nazi Atrocities: Germany Did This.
+Nazi atrocities. Germany did this.
+
+[Free France] Join the French Air Forces.
+Join the French Air Forces.</pre></details>
+</main>
+<footer><div class="in">A COML 1650 digital humanities project. One hundred posters, eight producers, 1937–1945. Images are served from Wikimedia Commons and belong to the archives credited on each slide. Codes, corpus and build script: <a href="data.html">Data &amp; method</a>.</div></footer>
+</body></html>
