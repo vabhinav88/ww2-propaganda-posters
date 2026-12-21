@@ -121,7 +121,7 @@ def page(fname, title, kicker, h1, lede, body, hero_id):
 <nav class="nav"><div class="in"><a class="brand" href="index.html">WW2 <span>★</span> Propaganda Posters</a><ul>{nav}</ul></div></nav>
 <header class="hero"><div class="bg" style="background-image:url('{E(bg)}')"></div><div class="in"><div class="kicker">{E(kicker)}</div><h1>{h1}</h1><p class="lede">{lede}</p></div></header>
 <main class="wrap">{body}</main>
-<footer><div class="in">A COML 1650 digital humanities project. One hundred posters, eight producers, 1937–1945. Images are served from Wikimedia Commons and belong to the archives credited on each slide.</div></footer>
+<footer></footer>
 </body></html>"""
     open(fname, "w").write(doc)
 
@@ -337,7 +337,7 @@ jp_bw = [p for p in P if p["country"] == "Japan" and p["mean_sat"] < 0.05]
 body = f"""
 <div class="prose narrow"><p class="lead">This page is about the colours of the posters rather than their pictures. I measured every pixel of all hundred and compared the eight producers, starting with the colour I expected to divide them: red.</p>
 <h3 style="margin-top:1.4rem">How I measured it</h3>
-<p>I shrank each of the hundred poster scans to 300 pixels on its long side and converted every pixel from RGB to hue, saturation and brightness. I then sorted each pixel into one of nine named buckets: red, orange, yellow, green, blue, purple, white, grey and black. A pixel darker than 22% brightness counts as black whatever its hue; a pixel with saturation under 0.28 counts as white or grey, so that aged, yellowed paper is read as neutral rather than as orange. For each poster I recorded the share of pixels in each bucket, the mean saturation (0 is grey, 1 is vivid), the mean brightness, and a colourfulness score (Hasler and Süsstrunk's metric, which rewards both the spread and the intensity of colour). I also ran a five-colour k-means clustering on each poster's pixels to get its dominant palette as hex codes, and a six-colour clustering on all of a producer's posters pooled together to get a palette for each country. The posters are archive scans of different ages and quality, so what I am measuring is the poster as it survives, with its paper, fading and photography included.</p>{lg}</div>
+<p>I shrank each of the hundred poster scans to 300 pixels on its long side and converted every pixel from RGB to hue, saturation and brightness. I then sorted each pixel into one of nine named buckets: red, orange, yellow, green, blue, purple, white, grey and black. A pixel darker than 22% brightness counts as black whatever its hue; a pixel with saturation under 0.28 counts as white or grey, so that aged, yellowed paper is read as neutral rather than as orange. For each poster I recorded the share of pixels in each bucket, the mean saturation (0 is grey, 1 is vivid), the mean brightness, and a colourfulness score (Hasler and Süsstrunk's metric, which rewards both the spread and the intensity of colour). To get the palettes as hex codes I used Python's Pillow and NumPy libraries: Pillow to read and shrink the scans, NumPy to run a k-means clustering of the pixels, five colours for each poster and six colours for all of a producer's posters pooled together. This is the same approach that palette tools such as Adobe Color's Extract Theme and Color Thief use to pull hex codes out of an image. The posters are archive scans of different ages and quality, so what I am measuring is the poster as it survives, with its paper, fading and photography included.</p>{lg}</div>
 <div class="findings">
 {card("Finding", "Red belongs to everyone", f"{100 * bl_red['Allied']:.0f}% <small>Allied</small> {100 * bl_red['Axis']:.0f}%<small>Axis</small>", f"On average one pixel in ten is red on both sides. Vichy France prints the most red of any producer ({100 * cmean(C['Vichy France'], 'share_red'):.0f}%), and the Soviet Union, which I expected to lead, prints the least of the major powers ({100 * cmean(C['Soviet Union'], 'share_red'):.0f}%). The Soviet set here is dominated by TASS window posters, stencilled on cream paper with red used as an accent rather than a ground.", "red")}
 {card("Finding", "Germany and America print the darkest posters", f"{100 * cmean(C['Germany'], 'share_black'):.0f}% <small>Germany</small> {100 * cmean(C['United States'], 'share_black'):.0f}%<small>USA</small>", f"More than a fifth of the pixels in a German or American poster are near-black. The darkest single posters are 'Avenge December 7' ({100 * COL_BY_ID['US_05']['share_black']:.0f}% black) and the two German silence posters. I think both countries used darkness the same way, as menace: the black is where the enemy or the night is.", "axis")}
@@ -360,12 +360,6 @@ body = f"""
 <div class="section-title"><span class="num">Palettes</span><h2>Six colours per producer</h2></div>
 <div class="prose narrow"><p>Each strip is a six-colour k-means palette of all of a producer's posters pooled together; the width of a swatch is the share of pixels closest to it. Every producer resolves to the same family: a paper cream, a near-black, two browns or greys, and one red. What differs is the proportion.</p></div>
 <div class="palettes">{country_pal_html}</div>
-<div class="section-title"><span class="num">Close reading</span><h2>The two reddest posters</h2></div>
-{pair("UK_01", "US_02", f"{100 * COL_BY_ID['UK_01']['share_red']:.0f}% red. A single flat colour and a crown, meant to reassure. Nothing in it moves.", f"{100 * COL_BY_ID['US_02']['share_red']:.0f}% red. The same hue as a wall of blood behind a dagger through a Bible. The colour does the opposite work.")}
-<div class="prose narrow"><p>The two most red posters in the hundred sit on the same side of the war and could hardly mean more different things. I take this as the limit of colour analysis: the measurement finds the same red in both, and the meaning of the red depends entirely on what is drawn on top of it.</p></div>
-<div class="section-title"><span class="num">All hundred</span><h2>Every poster with its five dominant colours</h2></div>
-<p class="note">Hover a swatch for its hex code and share of pixels. Posters are in StoryMap order.</p>
-{poster_pal_html}
 """
 page("colour.html", "Colour", "Analysis 04", "Red, black<br>and paper", "Every pixel of every poster, sorted into nine colours and compared across the eight producers.", body, "US_02")
 
@@ -432,7 +426,7 @@ body = f"""
 <dt>poster_text_en</dt><dd>The words printed on the poster, transcribed and translated into English; this is the Voyant corpus.</dd>
 </dl>
 <h3>Colour</h3>
-<p>The colour measurements are described on the <a href="colour.html">colour page</a> itself, alongside the results.</p>
+<p>The colour measurements are described on the <a href="colour.html">colour page</a> itself, alongside the results. I extracted the hex-code palettes with Python's Pillow and NumPy libraries (k-means over the pixels of each scan), the same method behind palette tools such as Adobe Color's Extract Theme and Color Thief; the per-poster palettes are in <a href="data/colors.csv">data/colors.csv</a>.</p>
 <h3>Voyant</h3>
 <p>I built the text corpus as eight documents, one per producer, each containing the title and transcribed text of that producer's posters in English. The Voyant panels load those files directly. Because Voyant stems and stop-lists in English, I translated everything rather than mixing seven languages. The obvious error here is that the translation smooths over differences of register between, say, a TASS rhyme and a Vichy slogan.</p>
 <h3>Caveats</h3>
