@@ -434,7 +434,7 @@ body = f"""
 <h3>Colour</h3>
 <p>The colour measurements are described on the <a href="colour.html">colour page</a> itself, alongside the results.</p>
 <h3>Voyant</h3>
-<p>I built the text corpus as eight documents, one per producer, each containing the title and transcribed text of that producer's posters in English. The Voyant panels load those files directly. Because Voyant stems and stop-lists in English, I translated everything rather than mixing seven languages, and I accept that the translation smooths over differences of register between, say, a TASS rhyme and a Vichy slogan.</p>
+<p>I built the text corpus as eight documents, one per producer, each containing the title and transcribed text of that producer's posters in English. The Voyant panels load those files directly. Because Voyant stems and stop-lists in English, I translated everything rather than mixing seven languages. The obvious error here is that the translation smooths over differences of register between, say, a TASS rhyme and a Vichy slogan.</p>
 <h3>Caveats</h3>
 <p>The dehumanization scale rewards the obvious. A photograph of real prisoners labelled 'subhuman' scores 3 because of one word, and a rat in a trap scores 3 because of one drawing; the first was part of a genocide and the second was a joke about scrap metal. I use the counts to find things to read closely. The sample is a sample of famous posters, the coding is mine alone, and the colour measurements include the paper and the scanner as well as the printer's ink.</p>
 <h3>Data</h3>
