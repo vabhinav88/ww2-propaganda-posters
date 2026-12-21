@@ -11,7 +11,7 @@ COLORS = json.load(open("data/colors.json"))
 BY_ID = {r["id"]: r for r in R}
 COL_BY_ID = {p["id"]: p for p in COLORS["posters"]}
 
-VOYANT_CORPUS = ""  # set after the corpus has been created once at voyant-tools.org from the hosted files
+VOYANT_CORPUS = "b3903d0e0031ccd2c5366778451c1f0e"  # created once at voyant-tools.org from the hosted corpus files (8 documents, 1,461 tokens)
 STORYMAP = "https://uploads.knightlab.com/storymapjs/c5d4dcd36d3ef2d8ed538fb461dd02b0/ww2-posters/index.html"
 COUNTRIES = ["United States", "United Kingdom", "Soviet Union", "Free France", "Germany", "Italy", "Japan", "Vichy France"]
 BLOC_OF = {"United States": "Allied", "United Kingdom": "Allied", "Soviet Union": "Allied", "Free France": "Allied",
@@ -385,8 +385,8 @@ body = f"""
 {card("Finding", "Vichy counts attacks and nationalities", "attacks · jew · polish · bolshevism · marshal", "One poster dominates the Vichy word list: the Red Poster, which lists Resistance fighters by nationality, religion and number of attacks. Even in a corpus of twelve posters, the regime's two obsessions, foreign Jews and the Marshal, sit at the top.", "vichy")}
 </div>
 <div class="section-title"><span class="num">Live</span><h2>Voyant Tools on the poster corpus</h2></div>
-<div class="voyant-frame"><h3>Cirrus: the whole corpus as a word cloud</h3><iframe data-tool="Cirrus" data-extra="&stopList=auto&limit=80" title="Voyant Cirrus"></iframe>{fallback("img/voyant_cirrus.png", "the Cirrus panel")}</div>
-<div class="voyant-frame"><h3>Trends: relative frequency of chosen words across the eight producers</h3><iframe data-tool="Trends" data-extra="&query=enemy&query=death&query=work&query=victory&query=jap&query=hitler&query=bolshevism&mode=document" title="Voyant Trends"></iframe>{fallback("img/voyant_trends.png", "the Trends panel")}</div>
+<div class="voyant-frame"><h3>Cirrus: the whole corpus as a word cloud</h3><iframe data-tool="Cirrus" data-extra="&stopList=auto&limit=80" title="Voyant Cirrus"></iframe>{fallback("img/voyant_cirrus.jpg", "the Cirrus panel")}</div>
+<div class="voyant-frame"><h3>Trends: relative frequency of chosen words across the eight producers</h3><iframe data-tool="Trends" data-extra="&query=enemy&query=death&query=work&query=victory&query=jap&query=hitler&query=bolshevism&mode=corpus" title="Voyant Trends"></iframe>{fallback("img/voyant_trends.jpg", "the Trends panel")}</div>
 <script>
 (function(){{
   var base = location.origin + location.pathname.replace(/[^/]*$/, '') + 'data/corpus/';
@@ -402,7 +402,7 @@ body = f"""
 <div class="section-title"><span class="num">Reading</span><h2>What I think the words are doing</h2></div>
 <div class="prose narrow">
 <p>The word cloud is dominated by 'enemy', 'war', 'Hitler' and 'victory', and I think that already says something about the genre: a poster has room for perhaps ten words, and most producers spent them on naming the opponent or promising the end. 'Death' sits near the centre too, and almost all of it is Soviet. 'Death to the invaders', 'blood for blood, death for death', 'death to fascism': the Soviet posters speak in the imperative and the word they repeat is the one the others avoid. I read that as a difference in how much the state believed it could ask of its public. The British posters, by contrast, are built out of 'talk', 'careless', 'costs' and 'lives', a vocabulary of domestic caution; the most frequent British verb is about keeping quiet, and the enemy appears mostly as a cartoon name.</p>
-<p>In the Trends panel, 'work' appears in the German, Soviet and Vichy documents and nowhere else. I think this meant that the three producers who most needed labour from their populations said so plainly, while the Americans wrapped the same demand in a slogan about staying on the job until the enemy is wiped out. 'Victory' is the one word almost everyone shares, and it is used in two different tenses: as a promise in the German and Italian posters ('victory or Bolshevism', 'they shall not prevail') and as a job in the Allied ones ('everything for victory', 'dig for victory'). The slurs are also visible, and I left them in deliberately: 'Jap' is the single most distinctive American word, which is a fact about the posters that a polite corpus would hide.</p>
+<p>In the Trends panel, 'work' appears three times in the whole corpus: once in a German poster, once in a Vichy poster, and once in an American poster that is describing Japanese workers. I think this meant that the two producers who most needed labour from their own populations, Germany and Vichy, said so plainly, while the Americans and Soviets turned the same demand into slogans about production, the front and staying on the job. 'Victory' is the one word almost everyone shares, and it is used in two different tenses: as a promise in the German posters ('victory or Bolshevism', 'Germany's victory, Europe's freedom') and as a job in the Allied ones ('everything for victory', 'dig for victory'). The slurs are also visible, and I left them in deliberately: 'Jap' is the single most distinctive American word, which is a fact about the posters that a polite corpus would hide.</p>
 <p>What the word counts cannot see is tone, and that is where I think the pictures and the text analysis need each other. 'Enemy' in a British poster is Furtive Fritz with his ears; 'enemy' in a German poster is a louse. The same word, counted the same way, is doing opposite things, and the only way I found to tell them apart was to look.</p>
 </div>
 <div class="section-title"><span class="num">Counts</span><h2>The most frequent words, counted offline</h2></div>
