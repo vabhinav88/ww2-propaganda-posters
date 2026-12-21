@@ -13,7 +13,7 @@
 <h3>The StoryMap</h3>
 <p>I placed each poster at the city where it was printed or commissioned, with small offsets so that pins in the same city stay visible. For every slide I wrote a description of three to four lines covering the image and its context, then named the emotion the poster works on and the action it asks for. Keeping the format identical across all hundred slides was deliberate: it makes the posters comparable and gives the content coding something to rest on.</p>
 <h3>Content coding</h3>
-<p>I coded each poster once, after reading the poster text and its published commentary. The variables are closed lists so that counts can be compared across producers. I recorded my judgement calls in a note column of the coding sheet; a second coder would disagree with some rows, and those are the rows with notes.</p>
+<p>I coded each poster once, after reading the poster text and its published commentary. The variables are closed lists so that counts can be compared across producers. I noted my judgement calls as I went; a second coder would disagree with some of them.</p>
 <dl class="codebook">
 <dt>bloc</dt><dd>Allied (US, UK, USSR, Free France), Axis (Germany, Italy, Japan) or Vichy France, which I kept separate because it was a collaborating government rather than an Axis power.</dd>
 <dt>enemy_form</dt><dd>How the enemy is drawn: absent; symbol or text only (a flag, an armband, a name); realistic human; leader caricature; racial caricature; animal or vermin; monster or death figure.</dd>
@@ -25,13 +25,11 @@
 <dt>poster_text_en</dt><dd>The words printed on the poster, transcribed and translated into English; this is the Voyant corpus.</dd>
 </dl>
 <h3>Colour</h3>
-<p>The colour measurements are described on the <a href="colour.html">colour page</a> itself, alongside the results. I extracted the hex-code palettes with Python's Pillow and NumPy libraries (k-means over the pixels of each scan), the same method behind palette tools such as Adobe Color's Extract Theme and Color Thief; the per-poster palettes are in <a href="data/colors.csv">data/colors.csv</a>.</p>
+<p>The colour measurements are described on the <a href="colour.html">colour page</a> itself, alongside the results. I extracted the hex-code palettes with Python's Pillow and NumPy libraries (k-means over the pixels of each scan), the same method behind palette tools such as Adobe Color's Extract Theme and Color Thief.</p>
 <h3>Voyant</h3>
 <p>I built the text corpus as eight documents, one per producer, each containing the title and transcribed text of that producer's posters in English. The Voyant panels load those files directly. Because Voyant stems and stop-lists in English, I translated everything rather than mixing seven languages. The obvious error here is that the translation smooths over differences of register between, say, a TASS rhyme and a Vichy slogan.</p>
 <h3>Caveats</h3>
 <p>The dehumanization scale rewards the obvious. A photograph of real prisoners labelled 'subhuman' scores 3 because of one word, and a rat in a trap scores 3 because of one drawing; the first was part of a genocide and the second was a joke about scrap metal. I use the counts to find things to read closely. The sample is a sample of famous posters, the coding is mine alone, and the colour measurements include the paper and the scanner as well as the printer's ink.</p>
-<h3>Data</h3>
-<p>The coding sheet is in <a href="data/codes.csv">data/codes.csv</a>, the colour measurements in <a href="data/colors.csv">data/colors.csv</a>, and the Voyant corpus in <a href="data/corpus/">data/corpus/</a>.</p>
 </div>
 </main>
 <footer></footer>
