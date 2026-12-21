@@ -2,7 +2,11 @@
 
 A COML 1650 digital humanities project: one hundred famous, extreme or much-analysed WWII propaganda posters from the United States, the United Kingdom, the Soviet Union, Free France, Germany, Italy, Japan and Vichy France, placed on a StoryMapJS map and analysed four ways.
 
-**Live site:** served with GitHub Pages from this repository (see Settings → Pages, or the "Deploy site to GitHub Pages" workflow).
+**Live site:** https://vabhinav88.github.io/ww2-propaganda-posters/  
+**Repository:** https://github.com/vabhinav88/ww2-propaganda-posters  
+**StoryMap:** https://uploads.knightlab.com/storymapjs/c5d4dcd36d3ef2d8ed538fb461dd02b0/ww2-posters/index.html
+
+The site is deployed by the "Deploy site to GitHub Pages" workflow on every push to `main`.
 
 ## What is here
 
